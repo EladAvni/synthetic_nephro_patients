@@ -1,11 +1,11 @@
-// Builds review_pack/: concrete examples and walkthroughs from real runs. usage: node eval/make_review_pack.mjs
+// Builds docs/review_pack/: concrete examples and walkthroughs from real runs. usage: node eval/make_review_pack.mjs
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { buildPatient } from '../extractor/patient.mjs';
 import { toDays } from '../extractor/dates.mjs';
 import { dateOk, eventDateOk, eventDocumentable } from './score.mjs';
 const shown = (x) => x.date ?? `${x.lo}..${x.hi}`; // a window has no single date
 
-const OUT = 'review_pack'; mkdirSync(OUT, { recursive: true });
+const OUT = 'docs/review_pack'; mkdirSync(OUT, { recursive: true });
 const close = (a, b) => Math.abs(a - b) <= 0.03 * Math.abs(b) + 0.011;
 const load = (dir) => readdirSync(dir).filter((x) => /^P\d+$/.test(x)).sort().map((pid) => {
   const f = JSON.parse(readFileSync(`${dir}/${pid}/patient.json`, 'utf8'));
