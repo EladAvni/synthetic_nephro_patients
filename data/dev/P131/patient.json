@@ -1,0 +1,5145 @@
+{
+ "synthetic": true,
+ "notice": "FICTIONAL DATA - generated for software testing only. Not medical information.",
+ "patient": {
+  "pid": "P131",
+  "first_name": "מרדכי",
+  "last_name": "נחום",
+  "fake_id": "000548987",
+  "sex": "M",
+  "birth_date": "1958-05-07",
+  "city": "מושב שקד-סים (סימולציה)"
+ },
+ "documents": [
+  {
+   "doc_id": "P131-D001",
+   "date": "2017-12-13",
+   "department": "מחלקה אורתופדית",
+   "doc_type": "discharge_letter",
+   "relevance": "unrelated",
+   "author": "ד\"ר ח. סלאמה",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nמכתב שחרור\nשם יחידה: מחלקה אורתופדית\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 59 | מין: זכר\nתאריך: 13/12/2017 שעה: 09:31 | מספר ביקור: 44657865\n------------------------------------------------------------\nאבחנה: FRACTURE NECK OF FEMUR\nנפילה בבית, שבר צוואר ירך שמאל. בוצעה החלפת מפרק חלקית. הומלץ טיפול לאוסטאופורוזיס.\nמעבדה לאחר ניתוח: המוגלובין בדם 14.1, קריאטינין בסרום:1.22\nטיפול: CLEXANE 40 mg SC\nחתימה: ד\"ר ח. סלאמה\n",
+   "spans": [
+    {
+     "start": 142,
+     "end": 152,
+     "label": "DATE",
+     "text": "13/12/2017",
+     "date": "2017-12-13",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 255,
+     "end": 277,
+     "label": "DIAGNOSIS",
+     "text": "FRACTURE NECK OF FEMUR",
+     "icd": "820.8",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 380,
+     "end": 393,
+     "label": "LAB_NAME",
+     "text": "המוגלובין בדם",
+     "group": "m2_6532",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2017-12-13"
+    },
+    {
+     "start": 394,
+     "end": 398,
+     "label": "LAB_VALUE",
+     "text": "14.1",
+     "group": "m2_6532",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2017-12-13",
+     "unit": "g/dL",
+     "value_canonical": 14.1,
+     "value_as_written": 14.1
+    },
+    {
+     "start": 400,
+     "end": 415,
+     "label": "LAB_NAME",
+     "text": "קריאטינין בסרום",
+     "group": "m4_8811",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2017-12-13"
+    },
+    {
+     "start": 416,
+     "end": 420,
+     "label": "LAB_VALUE",
+     "text": "1.22",
+     "group": "m4_8811",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2017-12-13",
+     "unit": "mg/dL",
+     "value_canonical": 1.22,
+     "value_as_written": 1.22
+    },
+    {
+     "start": 428,
+     "end": 444,
+     "label": "DRUG",
+     "text": "CLEXANE 40 mg SC",
+     "drug": "enoxaparin"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D002",
+   "date": "2022-08-10",
+   "department": "כירורגיה כללית",
+   "doc_type": "discharge_letter",
+   "relevance": "unrelated",
+   "author": "ד\"ר מ. אלון",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nמכתב שחרור\nשם יחידה: כירורגיה כללית\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 64 | מין: זכר\nתאריך: 10/08/2022 שעה: 12:58 | מספר ביקור: 44698586\n------------------------------------------------------------\nאבחנה: INGUINAL HERNIA - S/P REPAIR\nתיקון בקע מפשעתי שמאל עם רשת. מהלך תקין, שחרור ביום הניתוח.\nחתימה: ד\"ר מ. אלון\n",
+   "spans": [
+    {
+     "start": 141,
+     "end": 151,
+     "label": "DATE",
+     "text": "10/08/2022",
+     "date": "2022-08-10",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 254,
+     "end": 282,
+     "label": "DIAGNOSIS",
+     "text": "INGUINAL HERNIA - S/P REPAIR",
+     "icd": "550.90",
+     "relevance": "unrelated"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D003",
+   "date": "2024-06-05",
+   "department": "מעבדה מרכזית",
+   "doc_type": "lab_report",
+   "relevance": "renal",
+   "author": null,
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nמעבדה מרכזית - תוצאות בדיקות\nשם: מרדכי נחום  ת.ז.: 000548987\nתאריך לקיחה: 05/06/2024 08:25\nבדיקה                   ערך       יחידות          טווח תקין\nCRE                     1.46 H    mg/dL           0.5-1.1\neGFR                    53 L      mL/min/1.73m2   60-200\nUrea                    67 H      mg/dL           15-45\nNa                      143       mmol/L          135-145\nK+                      4.1       mmol/L          3.5-5.1\nhgb                     14.1      g/dL            12-16\nBicarb                  26        mmol/L          22-29\nACR                     767 H     mg/g            0-30\nUA                      5.3       mg/dL           2.5-7.0\nLDL                     46        mg/dL           0-100\nFerr                    66        ng/mL           30-300\nWBC                     6.7       K/µL            4-11\n",
+   "spans": [
+    {
+     "start": 108,
+     "end": 118,
+     "label": "DATE",
+     "text": "05/06/2024",
+     "date": "2024-06-05",
+     "precision": "day",
+     "role": "specimen_date"
+    },
+    {
+     "start": 185,
+     "end": 188,
+     "label": "LAB_NAME",
+     "text": "CRE",
+     "group": "r1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-06-05"
+    },
+    {
+     "start": 209,
+     "end": 213,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "r1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46
+    },
+    {
+     "start": 219,
+     "end": 224,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r1",
+     "test": "creatinine",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 243,
+     "end": 247,
+     "label": "LAB_NAME",
+     "text": "eGFR",
+     "group": "r4",
+     "test": "egfr",
+     "gt_ref": "egfr@2024-06-05"
+    },
+    {
+     "start": 267,
+     "end": 269,
+     "label": "LAB_VALUE",
+     "text": "53",
+     "group": "r4",
+     "test": "egfr",
+     "gt_ref": "egfr@2024-06-05",
+     "unit": "mL/min/1.73m2",
+     "value_canonical": 53,
+     "value_as_written": 53.0
+    },
+    {
+     "start": 277,
+     "end": 290,
+     "label": "LAB_UNIT",
+     "text": "mL/min/1.73m2",
+     "group": "r4",
+     "test": "egfr",
+     "unit": "mL/min/1.73m2"
+    },
+    {
+     "start": 300,
+     "end": 304,
+     "label": "LAB_NAME",
+     "text": "Urea",
+     "group": "r7",
+     "test": "urea",
+     "gt_ref": "urea@2024-06-05"
+    },
+    {
+     "start": 324,
+     "end": 326,
+     "label": "LAB_VALUE",
+     "text": "67",
+     "group": "r7",
+     "test": "urea",
+     "gt_ref": "urea@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 67,
+     "value_as_written": 67.0
+    },
+    {
+     "start": 334,
+     "end": 339,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r7",
+     "test": "urea",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 356,
+     "end": 358,
+     "label": "LAB_NAME",
+     "text": "Na",
+     "group": "r10",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-06-05"
+    },
+    {
+     "start": 380,
+     "end": 383,
+     "label": "LAB_VALUE",
+     "text": "143",
+     "group": "r10",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-06-05",
+     "unit": "mmol/L",
+     "value_canonical": 143,
+     "value_as_written": 143.0
+    },
+    {
+     "start": 390,
+     "end": 396,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "r10",
+     "test": "sodium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 414,
+     "end": 416,
+     "label": "LAB_NAME",
+     "text": "K+",
+     "group": "r13",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-06-05"
+    },
+    {
+     "start": 438,
+     "end": 441,
+     "label": "LAB_VALUE",
+     "text": "4.1",
+     "group": "r13",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-06-05",
+     "unit": "mmol/L",
+     "value_canonical": 4.1,
+     "value_as_written": 4.1
+    },
+    {
+     "start": 448,
+     "end": 454,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "r13",
+     "test": "potassium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 472,
+     "end": 475,
+     "label": "LAB_NAME",
+     "text": "hgb",
+     "group": "r16",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-06-05"
+    },
+    {
+     "start": 496,
+     "end": 500,
+     "label": "LAB_VALUE",
+     "text": "14.1",
+     "group": "r16",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-06-05",
+     "unit": "g/dL",
+     "value_canonical": 14.1,
+     "value_as_written": 14.1
+    },
+    {
+     "start": 506,
+     "end": 510,
+     "label": "LAB_UNIT",
+     "text": "g/dL",
+     "group": "r16",
+     "test": "hemoglobin",
+     "unit": "g/dL"
+    },
+    {
+     "start": 528,
+     "end": 534,
+     "label": "LAB_NAME",
+     "text": "Bicarb",
+     "group": "r19",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2024-06-05"
+    },
+    {
+     "start": 552,
+     "end": 554,
+     "label": "LAB_VALUE",
+     "text": "26",
+     "group": "r19",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2024-06-05",
+     "unit": "mmol/L",
+     "value_canonical": 26,
+     "value_as_written": 26.0
+    },
+    {
+     "start": 562,
+     "end": 568,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "r19",
+     "test": "bicarbonate",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 584,
+     "end": 587,
+     "label": "LAB_NAME",
+     "text": "ACR",
+     "group": "r22",
+     "test": "uacr",
+     "gt_ref": "uacr@2024-06-05"
+    },
+    {
+     "start": 608,
+     "end": 611,
+     "label": "LAB_VALUE",
+     "text": "767",
+     "group": "r22",
+     "test": "uacr",
+     "gt_ref": "uacr@2024-06-05",
+     "unit": "mg/g",
+     "value_canonical": 767,
+     "value_as_written": 767.0
+    },
+    {
+     "start": 618,
+     "end": 622,
+     "label": "LAB_UNIT",
+     "text": "mg/g",
+     "group": "r22",
+     "test": "uacr",
+     "unit": "mg/g"
+    },
+    {
+     "start": 639,
+     "end": 641,
+     "label": "LAB_NAME",
+     "text": "UA",
+     "group": "r25",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-06-05"
+    },
+    {
+     "start": 663,
+     "end": 666,
+     "label": "LAB_VALUE",
+     "text": "5.3",
+     "group": "r25",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 5.3,
+     "value_as_written": 5.3
+    },
+    {
+     "start": 673,
+     "end": 678,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r25",
+     "test": "uric_acid",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 697,
+     "end": 700,
+     "label": "LAB_NAME",
+     "text": "LDL",
+     "group": "r28",
+     "test": "ldl",
+     "gt_ref": "ldl@2024-06-05"
+    },
+    {
+     "start": 721,
+     "end": 723,
+     "label": "LAB_VALUE",
+     "text": "46",
+     "group": "r28",
+     "test": "ldl",
+     "gt_ref": "ldl@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 46,
+     "value_as_written": 46.0
+    },
+    {
+     "start": 731,
+     "end": 736,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r28",
+     "test": "ldl",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 753,
+     "end": 757,
+     "label": "LAB_NAME",
+     "text": "Ferr",
+     "group": "r31",
+     "test": "ferritin",
+     "gt_ref": "ferritin@2024-06-05"
+    },
+    {
+     "start": 777,
+     "end": 779,
+     "label": "LAB_VALUE",
+     "text": "66",
+     "group": "r31",
+     "test": "ferritin",
+     "gt_ref": "ferritin@2024-06-05",
+     "unit": "ng/mL",
+     "value_canonical": 66,
+     "value_as_written": 66.0
+    },
+    {
+     "start": 787,
+     "end": 792,
+     "label": "LAB_UNIT",
+     "text": "ng/mL",
+     "group": "r31",
+     "test": "ferritin",
+     "unit": "ng/mL"
+    },
+    {
+     "start": 810,
+     "end": 813,
+     "label": "LAB_NAME",
+     "text": "WBC",
+     "group": "r34",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-06-05"
+    },
+    {
+     "start": 834,
+     "end": 837,
+     "label": "LAB_VALUE",
+     "text": "6.7",
+     "group": "r34",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-06-05",
+     "unit": "K/µL",
+     "value_canonical": 6.7,
+     "value_as_written": 6.7
+    },
+    {
+     "start": 844,
+     "end": 848,
+     "label": "LAB_UNIT",
+     "text": "K/µL",
+     "group": "r34",
+     "test": "wbc",
+     "unit": "K/µL"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D004",
+   "date": "2024-06-15",
+   "department": "מרפאה נפרולוגית",
+   "doc_type": "nephrology_visit",
+   "relevance": "renal",
+   "author": "ד\"ר נ. שגיא",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nסיכום ביקור רפואי\nשם יחידה: מרפאה נפרולוגית\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 66 | מין: זכר\nתאריך: 15/06/2024 שעה: 09:02 | מספר ביקור: 44739656\n------------------------------------------------------------\nאבחנות:\nקוד      | אבחנה\n583.9    | IGA NEPHROPATHY\n365.9    | GLAUCOMA\n401.9    | ESSENTIAL HYPERTENSION\n434.91   | ACUTE ISCHEMIC STROKE (CVA) - S/P\n272.4    | HYPERLIPIDEMIA\nV15.89   | S/P HIP FRACTURE\n414.01   | CORONARY ARTERY DISEASE, S/P PCI\n585.3    | CHRONIC KIDNEY DISEASE (CKD)\n\nתרופות קבועות:\n  NORVASC TAB 5 mg   5 mg   1X1 ביום\n  MICROPIRIN TAB 75 mg   75 mg   1X1 ביום\n  LIPITOR TAB 20 mg   20 mg   1X1 בערב\n  KINPEYGO CAP 4 mg   16 mg   1X1 ביום\n  FORXIGA TAB 10 mg   10 mg   1X1 ביום\n  XALATAN EYE DROPS   טיפה   1X1 בערב\n  OCSAAR TAB 50 mg   50 mg   1X1 ביום\n  CRESTOR TAB 10 mg   10 mg   1X1 בערב\n\nמדדים: לחץ דם 150/70, דופק 60, משקל 53 ק\"ג\n\nדיון:\nרקע: נפרופתיה מסוג IgA (אובחנה בביופסיה) שאובחנה לפני כ-1 שנים. בנוסף acute ischemic stroke (cva) - s/p, hyperlipidemia, glaucoma. עבר: החלפת מפרק ברך ימין ב-1998; כריתת כיס מרה לפרוסקופית ב-2008; שבר צוואר ירך שמאל לאחר נפילה ב-2017; תיקון בקע מפשעתי ב-2022. \n\nReferred for nephrology follow-up due to rising creatinine.\n\nכעת מתאר/ת עייפות וחולשה מזה מספר חודשים.\n\nמעבדה אחרונה 05/06:\nהמוגלובין בדם-14.1 (קודם ב 13.12.17: 14.1)\nS-Creat-1.46 (בדצמבר 2017: 1.22)\nGFR-53\nאוריאה בדם: 67\nנתרן-143\nאשלגן 4.1\nביקרבונט 26 mmol/L\nחומצת שתן:5.3\nפריטין בסרום: 66\nלויקוציטים 6.7\n\nלסיכום, מחלת כליות כרונית שלב 3a A3 על רקע נפרופתיה מסוג IgA (אובחנה בביופסיה). מגמת החמרה.\n\nהמלצות:\n** איזון לחץ דם, יעד מתחת ל-130/80\n** יש להימנע מטיפול ב-NSAIDs\n** אולטרסאונד כליות\n\nנרשם ע\"י: ד\"ר נ. שגיא, מרפאה נפרולוגית\n",
+   "spans": [
+    {
+     "start": 149,
+     "end": 159,
+     "label": "DATE",
+     "text": "15/06/2024",
+     "date": "2024-06-15",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 280,
+     "end": 285,
+     "label": "ICD",
+     "text": "583.9",
+     "icd": "583.9"
+    },
+    {
+     "start": 291,
+     "end": 306,
+     "label": "DIAGNOSIS",
+     "text": "IGA NEPHROPATHY",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 307,
+     "end": 312,
+     "label": "ICD",
+     "text": "365.9",
+     "icd": "365.9"
+    },
+    {
+     "start": 318,
+     "end": 326,
+     "label": "DIAGNOSIS",
+     "text": "GLAUCOMA",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 327,
+     "end": 332,
+     "label": "ICD",
+     "text": "401.9",
+     "icd": "401.9"
+    },
+    {
+     "start": 338,
+     "end": 360,
+     "label": "DIAGNOSIS",
+     "text": "ESSENTIAL HYPERTENSION",
+     "icd": "401.9",
+     "relevance": "related"
+    },
+    {
+     "start": 361,
+     "end": 367,
+     "label": "ICD",
+     "text": "434.91",
+     "icd": "434.91"
+    },
+    {
+     "start": 372,
+     "end": 405,
+     "label": "DIAGNOSIS",
+     "text": "ACUTE ISCHEMIC STROKE (CVA) - S/P",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 406,
+     "end": 411,
+     "label": "ICD",
+     "text": "272.4",
+     "icd": "272.4"
+    },
+    {
+     "start": 417,
+     "end": 431,
+     "label": "DIAGNOSIS",
+     "text": "HYPERLIPIDEMIA",
+     "icd": "272.4",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 432,
+     "end": 438,
+     "label": "ICD",
+     "text": "V15.89",
+     "icd": "V15.89"
+    },
+    {
+     "start": 443,
+     "end": 459,
+     "label": "DIAGNOSIS",
+     "text": "S/P HIP FRACTURE",
+     "icd": "V15.89",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 460,
+     "end": 466,
+     "label": "ICD",
+     "text": "414.01",
+     "icd": "414.01"
+    },
+    {
+     "start": 471,
+     "end": 503,
+     "label": "DIAGNOSIS",
+     "text": "CORONARY ARTERY DISEASE, S/P PCI",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 504,
+     "end": 509,
+     "label": "ICD",
+     "text": "585.3",
+     "icd": "585.3"
+    },
+    {
+     "start": 515,
+     "end": 543,
+     "label": "DIAGNOSIS",
+     "text": "CHRONIC KIDNEY DISEASE (CKD)",
+     "icd": "585.3",
+     "relevance": "renal"
+    },
+    {
+     "start": 562,
+     "end": 578,
+     "label": "DRUG",
+     "text": "NORVASC TAB 5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 581,
+     "end": 585,
+     "label": "DOSE",
+     "text": "5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 599,
+     "end": 619,
+     "label": "DRUG",
+     "text": "MICROPIRIN TAB 75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 622,
+     "end": 627,
+     "label": "DOSE",
+     "text": "75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 641,
+     "end": 658,
+     "label": "DRUG",
+     "text": "LIPITOR TAB 20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 661,
+     "end": 666,
+     "label": "DOSE",
+     "text": "20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 680,
+     "end": 697,
+     "label": "DRUG",
+     "text": "KINPEYGO CAP 4 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 700,
+     "end": 705,
+     "label": "DOSE",
+     "text": "16 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 719,
+     "end": 736,
+     "label": "DRUG",
+     "text": "FORXIGA TAB 10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 739,
+     "end": 744,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 758,
+     "end": 775,
+     "label": "DRUG",
+     "text": "XALATAN EYE DROPS",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 778,
+     "end": 782,
+     "label": "DOSE",
+     "text": "טיפה",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 796,
+     "end": 812,
+     "label": "DRUG",
+     "text": "OCSAAR TAB 50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 815,
+     "end": 820,
+     "label": "DOSE",
+     "text": "50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 834,
+     "end": 851,
+     "label": "DRUG",
+     "text": "CRESTOR TAB 10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 854,
+     "end": 859,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 886,
+     "end": 892,
+     "label": "VITAL",
+     "text": "150/70",
+     "vital": "bp"
+    },
+    {
+     "start": 927,
+     "end": 962,
+     "label": "DIAGNOSIS",
+     "text": "נפרופתיה מסוג IgA (אובחנה בביופסיה)",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 992,
+     "end": 1025,
+     "label": "DIAGNOSIS",
+     "text": "acute ischemic stroke (cva) - s/p",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1027,
+     "end": 1041,
+     "label": "DIAGNOSIS",
+     "text": "hyperlipidemia",
+     "icd": "272.4",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1043,
+     "end": 1051,
+     "label": "DIAGNOSIS",
+     "text": "glaucoma",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1058,
+     "end": 1084,
+     "label": "EVENT",
+     "text": "החלפת מפרק ברך ימין ב-1998",
+     "event": "knee",
+     "relevance": "unrelated",
+     "date": "1998-12-07",
+     "precision": "year"
+    },
+    {
+     "start": 1086,
+     "end": 1117,
+     "label": "EVENT",
+     "text": "כריתת כיס מרה לפרוסקופית ב-2008",
+     "event": "cholecystectomy",
+     "relevance": "unrelated",
+     "date": "2008-02-04",
+     "precision": "year"
+    },
+    {
+     "start": 1119,
+     "end": 1155,
+     "label": "EVENT",
+     "text": "שבר צוואר ירך שמאל לאחר נפילה ב-2017",
+     "event": "hip_fracture",
+     "relevance": "unrelated",
+     "date": "2017-12-13",
+     "precision": "year"
+    },
+    {
+     "start": 1157,
+     "end": 1180,
+     "label": "EVENT",
+     "text": "תיקון בקע מפשעתי ב-2022",
+     "event": "hernia",
+     "relevance": "unrelated",
+     "date": "2022-08-10",
+     "precision": "year"
+    },
+    {
+     "start": 1301,
+     "end": 1306,
+     "label": "DATE",
+     "text": "05/06",
+     "date": "2024-06-05",
+     "role": "lab_date"
+    },
+    {
+     "start": 1308,
+     "end": 1321,
+     "label": "LAB_NAME",
+     "text": "המוגלובין בדם",
+     "group": "m43_1311",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-06-05"
+    },
+    {
+     "start": 1322,
+     "end": 1326,
+     "label": "LAB_VALUE",
+     "text": "14.1",
+     "group": "m43_1311",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-06-05",
+     "unit": "g/dL",
+     "value_canonical": 14.1,
+     "value_as_written": 14.1
+    },
+    {
+     "start": 1333,
+     "end": 1343,
+     "label": "DATE",
+     "text": "ב 13.12.17",
+     "group": "h45",
+     "date": "2017-12-13",
+     "precision": "day",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1345,
+     "end": 1349,
+     "label": "LAB_VALUE",
+     "text": "14.1",
+     "group": "h45",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2017-12-13",
+     "unit": "g/dL",
+     "value_canonical": 14.1,
+     "value_as_written": 14.1,
+     "historical": true
+    },
+    {
+     "start": 1351,
+     "end": 1358,
+     "label": "LAB_NAME",
+     "text": "S-Creat",
+     "group": "m47_8890",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-06-05"
+    },
+    {
+     "start": 1359,
+     "end": 1363,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "m47_8890",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46
+    },
+    {
+     "start": 1365,
+     "end": 1376,
+     "label": "DATE",
+     "text": "בדצמבר 2017",
+     "group": "h49",
+     "date": "2017-12-13",
+     "precision": "month",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1378,
+     "end": 1382,
+     "label": "LAB_VALUE",
+     "text": "1.22",
+     "group": "h49",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2017-12-13",
+     "unit": "mg/dL",
+     "value_canonical": 1.22,
+     "value_as_written": 1.22,
+     "historical": true
+    },
+    {
+     "start": 1384,
+     "end": 1387,
+     "label": "LAB_NAME",
+     "text": "GFR",
+     "group": "m51_3922",
+     "test": "egfr",
+     "gt_ref": "egfr@2024-06-05"
+    },
+    {
+     "start": 1388,
+     "end": 1390,
+     "label": "LAB_VALUE",
+     "text": "53",
+     "group": "m51_3922",
+     "test": "egfr",
+     "gt_ref": "egfr@2024-06-05",
+     "unit": "mL/min/1.73m2",
+     "value_canonical": 53,
+     "value_as_written": 53.0
+    },
+    {
+     "start": 1391,
+     "end": 1401,
+     "label": "LAB_NAME",
+     "text": "אוריאה בדם",
+     "group": "m53_7759",
+     "test": "urea",
+     "gt_ref": "urea@2024-06-05"
+    },
+    {
+     "start": 1403,
+     "end": 1405,
+     "label": "LAB_VALUE",
+     "text": "67",
+     "group": "m53_7759",
+     "test": "urea",
+     "gt_ref": "urea@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 67,
+     "value_as_written": 67.0
+    },
+    {
+     "start": 1406,
+     "end": 1410,
+     "label": "LAB_NAME",
+     "text": "נתרן",
+     "group": "m55_4133",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-06-05"
+    },
+    {
+     "start": 1411,
+     "end": 1414,
+     "label": "LAB_VALUE",
+     "text": "143",
+     "group": "m55_4133",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-06-05",
+     "unit": "mmol/L",
+     "value_canonical": 143,
+     "value_as_written": 143.0
+    },
+    {
+     "start": 1415,
+     "end": 1420,
+     "label": "LAB_NAME",
+     "text": "אשלגן",
+     "group": "m57_3913",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-06-05"
+    },
+    {
+     "start": 1421,
+     "end": 1424,
+     "label": "LAB_VALUE",
+     "text": "4.1",
+     "group": "m57_3913",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-06-05",
+     "unit": "mmol/L",
+     "value_canonical": 4.1,
+     "value_as_written": 4.1
+    },
+    {
+     "start": 1425,
+     "end": 1433,
+     "label": "LAB_NAME",
+     "text": "ביקרבונט",
+     "group": "m59_9880",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2024-06-05"
+    },
+    {
+     "start": 1434,
+     "end": 1436,
+     "label": "LAB_VALUE",
+     "text": "26",
+     "group": "m59_9880",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2024-06-05",
+     "unit": "mmol/L",
+     "value_canonical": 26,
+     "value_as_written": 26.0
+    },
+    {
+     "start": 1437,
+     "end": 1443,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "m59_9880",
+     "test": "bicarbonate",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 1444,
+     "end": 1453,
+     "label": "LAB_NAME",
+     "text": "חומצת שתן",
+     "group": "m62_8972",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-06-05"
+    },
+    {
+     "start": 1454,
+     "end": 1457,
+     "label": "LAB_VALUE",
+     "text": "5.3",
+     "group": "m62_8972",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 5.3,
+     "value_as_written": 5.3
+    },
+    {
+     "start": 1458,
+     "end": 1470,
+     "label": "LAB_NAME",
+     "text": "פריטין בסרום",
+     "group": "m64_1942",
+     "test": "ferritin",
+     "gt_ref": "ferritin@2024-06-05"
+    },
+    {
+     "start": 1472,
+     "end": 1474,
+     "label": "LAB_VALUE",
+     "text": "66",
+     "group": "m64_1942",
+     "test": "ferritin",
+     "gt_ref": "ferritin@2024-06-05",
+     "unit": "ng/mL",
+     "value_canonical": 66,
+     "value_as_written": 66.0
+    },
+    {
+     "start": 1475,
+     "end": 1485,
+     "label": "LAB_NAME",
+     "text": "לויקוציטים",
+     "group": "m66_2972",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-06-05"
+    },
+    {
+     "start": 1486,
+     "end": 1489,
+     "label": "LAB_VALUE",
+     "text": "6.7",
+     "group": "m66_2972",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-06-05",
+     "unit": "K/µL",
+     "value_canonical": 6.7,
+     "value_as_written": 6.7
+    },
+    {
+     "start": 1499,
+     "end": 1526,
+     "label": "CKD_STAGE",
+     "text": "מחלת כליות כרונית שלב 3a A3",
+     "stage": "3a",
+     "albuminuria": "A3"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D005",
+   "date": "2024-07-06",
+   "department": "מכון דימות",
+   "doc_type": "imaging_report",
+   "relevance": "renal",
+   "author": null,
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nפענוח אולטרסאונד כליות\nשם יחידה: מכון דימות\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 66 | מין: זכר\nתאריך: 06/07/2024 שעה: 09:54 | מספר ביקור: 44745415\n------------------------------------------------------------\nממצאים: כליה ימין 9.4 ס\"מ, כליה שמאל 10.5 ס\"מ. ללא ממצא מוקדי.\nסיכום: ממצאים מתאימים למחלת כליות כרונית.\n",
+   "spans": [
+    {
+     "start": 149,
+     "end": 159,
+     "label": "DATE",
+     "text": "06/07/2024",
+     "date": "2024-07-06",
+     "precision": "day",
+     "role": "document_date"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D006",
+   "date": "2024-10-13",
+   "department": "מעבדה מרכזית",
+   "doc_type": "lab_report",
+   "relevance": "renal",
+   "author": null,
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nמעבדה מרכזית - תוצאות בדיקות\nשם: מרדכי נחום  ת.ז.: 000548987\nתאריך לקיחה: 13/10/2024 11:57\nבדיקה                   ערך       יחידות          טווח תקין\nCreatinine              1.49 H    mg/dL           0.5-1.1\neGFR (CKD-EPI)          51 L      mL/min/1.73m2   60-200\nUREA                    58 H      mg/dL           15-45\nNa+                     142       mmol/L          135-145\nPotassium               4.3       mmol/L          3.5-5.1\nHb.                     13.8      g/dL            12-16\ntCO2                    25        mmol/L          22-29\nPhosphorus              3.4       mg/dL           2.5-4.5\nUACR                    1078 H    mg/g            0-30\nUric Acid               4.9       mg/dL           2.5-7.0\nTransferrin sat.        20        %               20-50\nWBC                     8.8       K/µL            4-11\nPlatelets               296       K/µL            150-450\n",
+   "spans": [
+    {
+     "start": 108,
+     "end": 118,
+     "label": "DATE",
+     "text": "13/10/2024",
+     "date": "2024-10-13",
+     "precision": "day",
+     "role": "specimen_date"
+    },
+    {
+     "start": 185,
+     "end": 195,
+     "label": "LAB_NAME",
+     "text": "Creatinine",
+     "group": "r1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-10-13"
+    },
+    {
+     "start": 209,
+     "end": 213,
+     "label": "LAB_VALUE",
+     "text": "1.49",
+     "group": "r1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 1.49,
+     "value_as_written": 1.49
+    },
+    {
+     "start": 219,
+     "end": 224,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r1",
+     "test": "creatinine",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 243,
+     "end": 257,
+     "label": "LAB_NAME",
+     "text": "eGFR (CKD-EPI)",
+     "group": "r4",
+     "test": "egfr",
+     "gt_ref": "egfr@2024-10-13"
+    },
+    {
+     "start": 267,
+     "end": 269,
+     "label": "LAB_VALUE",
+     "text": "51",
+     "group": "r4",
+     "test": "egfr",
+     "gt_ref": "egfr@2024-10-13",
+     "unit": "mL/min/1.73m2",
+     "value_canonical": 51,
+     "value_as_written": 51.0
+    },
+    {
+     "start": 277,
+     "end": 290,
+     "label": "LAB_UNIT",
+     "text": "mL/min/1.73m2",
+     "group": "r4",
+     "test": "egfr",
+     "unit": "mL/min/1.73m2"
+    },
+    {
+     "start": 300,
+     "end": 304,
+     "label": "LAB_NAME",
+     "text": "UREA",
+     "group": "r7",
+     "test": "urea",
+     "gt_ref": "urea@2024-10-13"
+    },
+    {
+     "start": 324,
+     "end": 326,
+     "label": "LAB_VALUE",
+     "text": "58",
+     "group": "r7",
+     "test": "urea",
+     "gt_ref": "urea@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 58,
+     "value_as_written": 58.0
+    },
+    {
+     "start": 334,
+     "end": 339,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r7",
+     "test": "urea",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 356,
+     "end": 359,
+     "label": "LAB_NAME",
+     "text": "Na+",
+     "group": "r10",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-10-13"
+    },
+    {
+     "start": 380,
+     "end": 383,
+     "label": "LAB_VALUE",
+     "text": "142",
+     "group": "r10",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-10-13",
+     "unit": "mmol/L",
+     "value_canonical": 142,
+     "value_as_written": 142.0
+    },
+    {
+     "start": 390,
+     "end": 396,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "r10",
+     "test": "sodium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 414,
+     "end": 423,
+     "label": "LAB_NAME",
+     "text": "Potassium",
+     "group": "r13",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-10-13"
+    },
+    {
+     "start": 438,
+     "end": 441,
+     "label": "LAB_VALUE",
+     "text": "4.3",
+     "group": "r13",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-10-13",
+     "unit": "mmol/L",
+     "value_canonical": 4.3,
+     "value_as_written": 4.3
+    },
+    {
+     "start": 448,
+     "end": 454,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "r13",
+     "test": "potassium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 472,
+     "end": 475,
+     "label": "LAB_NAME",
+     "text": "Hb.",
+     "group": "r16",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-10-13"
+    },
+    {
+     "start": 496,
+     "end": 500,
+     "label": "LAB_VALUE",
+     "text": "13.8",
+     "group": "r16",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-10-13",
+     "unit": "g/dL",
+     "value_canonical": 13.8,
+     "value_as_written": 13.8
+    },
+    {
+     "start": 506,
+     "end": 510,
+     "label": "LAB_UNIT",
+     "text": "g/dL",
+     "group": "r16",
+     "test": "hemoglobin",
+     "unit": "g/dL"
+    },
+    {
+     "start": 528,
+     "end": 532,
+     "label": "LAB_NAME",
+     "text": "tCO2",
+     "group": "r19",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2024-10-13"
+    },
+    {
+     "start": 552,
+     "end": 554,
+     "label": "LAB_VALUE",
+     "text": "25",
+     "group": "r19",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2024-10-13",
+     "unit": "mmol/L",
+     "value_canonical": 25,
+     "value_as_written": 25.0
+    },
+    {
+     "start": 562,
+     "end": 568,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "r19",
+     "test": "bicarbonate",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 584,
+     "end": 594,
+     "label": "LAB_NAME",
+     "text": "Phosphorus",
+     "group": "r22",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2024-10-13"
+    },
+    {
+     "start": 608,
+     "end": 611,
+     "label": "LAB_VALUE",
+     "text": "3.4",
+     "group": "r22",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 3.4,
+     "value_as_written": 3.4
+    },
+    {
+     "start": 618,
+     "end": 623,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r22",
+     "test": "phosphorus",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 642,
+     "end": 646,
+     "label": "LAB_NAME",
+     "text": "UACR",
+     "group": "r25",
+     "test": "uacr",
+     "gt_ref": "uacr@2024-10-13"
+    },
+    {
+     "start": 666,
+     "end": 670,
+     "label": "LAB_VALUE",
+     "text": "1078",
+     "group": "r25",
+     "test": "uacr",
+     "gt_ref": "uacr@2024-10-13",
+     "unit": "mg/g",
+     "value_canonical": 1078,
+     "value_as_written": 1078.0
+    },
+    {
+     "start": 676,
+     "end": 680,
+     "label": "LAB_UNIT",
+     "text": "mg/g",
+     "group": "r25",
+     "test": "uacr",
+     "unit": "mg/g"
+    },
+    {
+     "start": 697,
+     "end": 706,
+     "label": "LAB_NAME",
+     "text": "Uric Acid",
+     "group": "r28",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-10-13"
+    },
+    {
+     "start": 721,
+     "end": 724,
+     "label": "LAB_VALUE",
+     "text": "4.9",
+     "group": "r28",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 4.9,
+     "value_as_written": 4.9
+    },
+    {
+     "start": 731,
+     "end": 736,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "r28",
+     "test": "uric_acid",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 755,
+     "end": 771,
+     "label": "LAB_NAME",
+     "text": "Transferrin sat.",
+     "group": "r31",
+     "test": "tsat",
+     "gt_ref": "tsat@2024-10-13"
+    },
+    {
+     "start": 779,
+     "end": 781,
+     "label": "LAB_VALUE",
+     "text": "20",
+     "group": "r31",
+     "test": "tsat",
+     "gt_ref": "tsat@2024-10-13",
+     "unit": "%",
+     "value_canonical": 20,
+     "value_as_written": 20.0
+    },
+    {
+     "start": 789,
+     "end": 790,
+     "label": "LAB_UNIT",
+     "text": "%",
+     "group": "r31",
+     "test": "tsat",
+     "unit": "%"
+    },
+    {
+     "start": 811,
+     "end": 814,
+     "label": "LAB_NAME",
+     "text": "WBC",
+     "group": "r34",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-10-13"
+    },
+    {
+     "start": 835,
+     "end": 838,
+     "label": "LAB_VALUE",
+     "text": "8.8",
+     "group": "r34",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-10-13",
+     "unit": "K/µL",
+     "value_canonical": 8.8,
+     "value_as_written": 8.8
+    },
+    {
+     "start": 845,
+     "end": 849,
+     "label": "LAB_UNIT",
+     "text": "K/µL",
+     "group": "r34",
+     "test": "wbc",
+     "unit": "K/µL"
+    },
+    {
+     "start": 866,
+     "end": 875,
+     "label": "LAB_NAME",
+     "text": "Platelets",
+     "group": "r37",
+     "test": "platelets",
+     "gt_ref": "platelets@2024-10-13"
+    },
+    {
+     "start": 890,
+     "end": 893,
+     "label": "LAB_VALUE",
+     "text": "296",
+     "group": "r37",
+     "test": "platelets",
+     "gt_ref": "platelets@2024-10-13",
+     "unit": "K/µL",
+     "value_canonical": 296,
+     "value_as_written": 296.0
+    },
+    {
+     "start": 900,
+     "end": 904,
+     "label": "LAB_UNIT",
+     "text": "K/µL",
+     "group": "r37",
+     "test": "platelets",
+     "unit": "K/µL"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D007",
+   "date": "2024-10-28",
+   "department": "מרפאה נפרולוגית",
+   "doc_type": "nephrology_visit",
+   "relevance": "renal",
+   "author": "ד\"ר מ. אלון",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nסיכום ביקור רפואי\nשם יחידה: מרפאה נפרולוגית\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 66 | מין: זכר\nתאריך: 28/10/2024 שעה: 13:51 | מספר ביקור: 44777064\n------------------------------------------------------------\nאבחנות:\nקוד      | אבחנה\n365.9    | GLAUCOMA\n272.4    | HYPERLIPIDEMIA\n434.91   | ACUTE ISCHEMIC STROKE (CVA) - S/P\n414.01   | CORONARY ARTERY DISEASE, S/P PCI\n401.9    | ESSENTIAL HYPERTENSION\n585.3    | CHRONIC KIDNEY DISEASE (CKD)\n583.9    | IGA NEPHROPATHY\n\nתרופות קבועות:\n  NORVASC TAB 5 mg   5 mg   1X1 ביום\n  MICROPIRIN TAB 75 mg   75 mg   1X1 ביום\n  LIPITOR TAB 20 mg   20 mg   1X1 בערב\n  KINPEYGO CAP 4 mg   16 mg   1X1 ביום\n  FORXIGA TAB 10 mg   10 mg   1X1 ביום\n  XALATAN EYE DROPS   טיפה   1X1 בערב\n  OCSAAR TAB 50 mg   50 mg   1X1 ביום\n  CRESTOR TAB 10 mg   10 mg   1X1 בערב\n\nמדדים: לחץ דם 144/66, דופק 62, משקל 97 ק\"ג\n\nדיון:\nרקע: נפרופתיה מסוג IgA (אובחנה בביופסיה) שאובחנה לפני כ-1 שנים. בנוסף glaucoma, essential hypertension. עבר: שבר צוואר ירך שמאל לאחר נפילה ב-2017. \n\nביקור מעקב. \n\nירידה בתיאבון וקושי בשינה.\n\nמעבדה אחרונה 13/10/2024:\nהמוגלובין בדם-13.8\nS-Creat 1.49 מ\"ג/ד\"ל (קודם 1.46 בJun 2024, בדצמבר 2017 היה 1.22)\nאוריאה בדם-58 מ\"ג/ד\"ל\nנתרן 142\nאשלגן 4.3 mmol/L\nזרחן: 3.4\nuacr: 1078\nחומצה אורית: 4.9 mg/dL\nסטורציית טרנספרין: 20\nלויקוציטים: 8.8\nטסיות-296\n\nלסיכום, מחלת כליות כרונית שלב 3a A3 על רקע נפרופתיה מסוג IgA (אובחנה בביופסיה). יציבות בתפקודי הכליות.\n\nהמלצות:\n** מעבדה לפני הביקור הבא: תפקודי כליות, אלקטרוליטים, ספירה\n** איזון לחץ דם, יעד מתחת ל-130/80\n** יש להימנע מטיפול ב-NSAIDs\n** אולטרסאונד כליות\n\nנרשם ע\"י: ד\"ר מ. אלון, מרפאה נפרולוגית\n",
+   "spans": [
+    {
+     "start": 149,
+     "end": 159,
+     "label": "DATE",
+     "text": "28/10/2024",
+     "date": "2024-10-28",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 280,
+     "end": 285,
+     "label": "ICD",
+     "text": "365.9",
+     "icd": "365.9"
+    },
+    {
+     "start": 291,
+     "end": 299,
+     "label": "DIAGNOSIS",
+     "text": "GLAUCOMA",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 300,
+     "end": 305,
+     "label": "ICD",
+     "text": "272.4",
+     "icd": "272.4"
+    },
+    {
+     "start": 311,
+     "end": 325,
+     "label": "DIAGNOSIS",
+     "text": "HYPERLIPIDEMIA",
+     "icd": "272.4",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 326,
+     "end": 332,
+     "label": "ICD",
+     "text": "434.91",
+     "icd": "434.91"
+    },
+    {
+     "start": 337,
+     "end": 370,
+     "label": "DIAGNOSIS",
+     "text": "ACUTE ISCHEMIC STROKE (CVA) - S/P",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 371,
+     "end": 377,
+     "label": "ICD",
+     "text": "414.01",
+     "icd": "414.01"
+    },
+    {
+     "start": 382,
+     "end": 414,
+     "label": "DIAGNOSIS",
+     "text": "CORONARY ARTERY DISEASE, S/P PCI",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 415,
+     "end": 420,
+     "label": "ICD",
+     "text": "401.9",
+     "icd": "401.9"
+    },
+    {
+     "start": 426,
+     "end": 448,
+     "label": "DIAGNOSIS",
+     "text": "ESSENTIAL HYPERTENSION",
+     "icd": "401.9",
+     "relevance": "related"
+    },
+    {
+     "start": 449,
+     "end": 454,
+     "label": "ICD",
+     "text": "585.3",
+     "icd": "585.3"
+    },
+    {
+     "start": 460,
+     "end": 488,
+     "label": "DIAGNOSIS",
+     "text": "CHRONIC KIDNEY DISEASE (CKD)",
+     "icd": "585.3",
+     "relevance": "renal"
+    },
+    {
+     "start": 489,
+     "end": 494,
+     "label": "ICD",
+     "text": "583.9",
+     "icd": "583.9"
+    },
+    {
+     "start": 500,
+     "end": 515,
+     "label": "DIAGNOSIS",
+     "text": "IGA NEPHROPATHY",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 534,
+     "end": 550,
+     "label": "DRUG",
+     "text": "NORVASC TAB 5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 553,
+     "end": 557,
+     "label": "DOSE",
+     "text": "5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 571,
+     "end": 591,
+     "label": "DRUG",
+     "text": "MICROPIRIN TAB 75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 594,
+     "end": 599,
+     "label": "DOSE",
+     "text": "75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 613,
+     "end": 630,
+     "label": "DRUG",
+     "text": "LIPITOR TAB 20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 633,
+     "end": 638,
+     "label": "DOSE",
+     "text": "20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 652,
+     "end": 669,
+     "label": "DRUG",
+     "text": "KINPEYGO CAP 4 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 672,
+     "end": 677,
+     "label": "DOSE",
+     "text": "16 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 691,
+     "end": 708,
+     "label": "DRUG",
+     "text": "FORXIGA TAB 10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 711,
+     "end": 716,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 730,
+     "end": 747,
+     "label": "DRUG",
+     "text": "XALATAN EYE DROPS",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 750,
+     "end": 754,
+     "label": "DOSE",
+     "text": "טיפה",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 768,
+     "end": 784,
+     "label": "DRUG",
+     "text": "OCSAAR TAB 50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 787,
+     "end": 792,
+     "label": "DOSE",
+     "text": "50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 806,
+     "end": 823,
+     "label": "DRUG",
+     "text": "CRESTOR TAB 10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 826,
+     "end": 831,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 858,
+     "end": 864,
+     "label": "VITAL",
+     "text": "144/66",
+     "vital": "bp"
+    },
+    {
+     "start": 899,
+     "end": 934,
+     "label": "DIAGNOSIS",
+     "text": "נפרופתיה מסוג IgA (אובחנה בביופסיה)",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 964,
+     "end": 972,
+     "label": "DIAGNOSIS",
+     "text": "glaucoma",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 974,
+     "end": 996,
+     "label": "DIAGNOSIS",
+     "text": "essential hypertension",
+     "icd": "401.9",
+     "relevance": "related"
+    },
+    {
+     "start": 1003,
+     "end": 1039,
+     "label": "EVENT",
+     "text": "שבר צוואר ירך שמאל לאחר נפילה ב-2017",
+     "event": "hip_fracture",
+     "relevance": "unrelated",
+     "date": "2017-12-13",
+     "precision": "year"
+    },
+    {
+     "start": 1098,
+     "end": 1108,
+     "label": "DATE",
+     "text": "13/10/2024",
+     "date": "2024-10-13",
+     "role": "lab_date"
+    },
+    {
+     "start": 1110,
+     "end": 1123,
+     "label": "LAB_NAME",
+     "text": "המוגלובין בדם",
+     "group": "m37_1454",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-10-13"
+    },
+    {
+     "start": 1124,
+     "end": 1128,
+     "label": "LAB_VALUE",
+     "text": "13.8",
+     "group": "m37_1454",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-10-13",
+     "unit": "g/dL",
+     "value_canonical": 13.8,
+     "value_as_written": 13.8
+    },
+    {
+     "start": 1129,
+     "end": 1136,
+     "label": "LAB_NAME",
+     "text": "S-Creat",
+     "group": "m39_5478",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-10-13"
+    },
+    {
+     "start": 1137,
+     "end": 1141,
+     "label": "LAB_VALUE",
+     "text": "1.49",
+     "group": "m39_5478",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 1.49,
+     "value_as_written": 1.49
+    },
+    {
+     "start": 1142,
+     "end": 1149,
+     "label": "LAB_UNIT",
+     "text": "מ\"ג/ד\"ל",
+     "group": "m39_5478",
+     "test": "creatinine",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 1156,
+     "end": 1160,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "h42",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-06-05",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46,
+     "historical": true
+    },
+    {
+     "start": 1161,
+     "end": 1170,
+     "label": "DATE",
+     "text": "בJun 2024",
+     "group": "h42",
+     "date": "2024-06-05",
+     "precision": "month",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1172,
+     "end": 1183,
+     "label": "DATE",
+     "text": "בדצמבר 2017",
+     "group": "h44",
+     "date": "2017-12-13",
+     "precision": "month",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1188,
+     "end": 1192,
+     "label": "LAB_VALUE",
+     "text": "1.22",
+     "group": "h44",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2017-12-13",
+     "unit": "mg/dL",
+     "value_canonical": 1.22,
+     "value_as_written": 1.22,
+     "historical": true
+    },
+    {
+     "start": 1194,
+     "end": 1204,
+     "label": "LAB_NAME",
+     "text": "אוריאה בדם",
+     "group": "m46_2927",
+     "test": "urea",
+     "gt_ref": "urea@2024-10-13"
+    },
+    {
+     "start": 1205,
+     "end": 1207,
+     "label": "LAB_VALUE",
+     "text": "58",
+     "group": "m46_2927",
+     "test": "urea",
+     "gt_ref": "urea@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 58,
+     "value_as_written": 58.0
+    },
+    {
+     "start": 1208,
+     "end": 1215,
+     "label": "LAB_UNIT",
+     "text": "מ\"ג/ד\"ל",
+     "group": "m46_2927",
+     "test": "urea",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 1216,
+     "end": 1220,
+     "label": "LAB_NAME",
+     "text": "נתרן",
+     "group": "m49_5993",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-10-13"
+    },
+    {
+     "start": 1221,
+     "end": 1224,
+     "label": "LAB_VALUE",
+     "text": "142",
+     "group": "m49_5993",
+     "test": "sodium",
+     "gt_ref": "sodium@2024-10-13",
+     "unit": "mmol/L",
+     "value_canonical": 142,
+     "value_as_written": 142.0
+    },
+    {
+     "start": 1225,
+     "end": 1230,
+     "label": "LAB_NAME",
+     "text": "אשלגן",
+     "group": "m51_2407",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-10-13"
+    },
+    {
+     "start": 1231,
+     "end": 1234,
+     "label": "LAB_VALUE",
+     "text": "4.3",
+     "group": "m51_2407",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-10-13",
+     "unit": "mmol/L",
+     "value_canonical": 4.3,
+     "value_as_written": 4.3
+    },
+    {
+     "start": 1235,
+     "end": 1241,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "m51_2407",
+     "test": "potassium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 1242,
+     "end": 1246,
+     "label": "LAB_NAME",
+     "text": "זרחן",
+     "group": "m54_5811",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2024-10-13"
+    },
+    {
+     "start": 1248,
+     "end": 1251,
+     "label": "LAB_VALUE",
+     "text": "3.4",
+     "group": "m54_5811",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 3.4,
+     "value_as_written": 3.4
+    },
+    {
+     "start": 1252,
+     "end": 1256,
+     "label": "LAB_NAME",
+     "text": "uacr",
+     "group": "m56_5389",
+     "test": "uacr",
+     "gt_ref": "uacr@2024-10-13"
+    },
+    {
+     "start": 1258,
+     "end": 1262,
+     "label": "LAB_VALUE",
+     "text": "1078",
+     "group": "m56_5389",
+     "test": "uacr",
+     "gt_ref": "uacr@2024-10-13",
+     "unit": "mg/g",
+     "value_canonical": 1078,
+     "value_as_written": 1078.0
+    },
+    {
+     "start": 1263,
+     "end": 1274,
+     "label": "LAB_NAME",
+     "text": "חומצה אורית",
+     "group": "m58_6800",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-10-13"
+    },
+    {
+     "start": 1276,
+     "end": 1279,
+     "label": "LAB_VALUE",
+     "text": "4.9",
+     "group": "m58_6800",
+     "test": "uric_acid",
+     "gt_ref": "uric_acid@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 4.9,
+     "value_as_written": 4.9
+    },
+    {
+     "start": 1280,
+     "end": 1285,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "m58_6800",
+     "test": "uric_acid",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 1286,
+     "end": 1303,
+     "label": "LAB_NAME",
+     "text": "סטורציית טרנספרין",
+     "group": "m61_1935",
+     "test": "tsat",
+     "gt_ref": "tsat@2024-10-13"
+    },
+    {
+     "start": 1305,
+     "end": 1307,
+     "label": "LAB_VALUE",
+     "text": "20",
+     "group": "m61_1935",
+     "test": "tsat",
+     "gt_ref": "tsat@2024-10-13",
+     "unit": "%",
+     "value_canonical": 20,
+     "value_as_written": 20.0
+    },
+    {
+     "start": 1308,
+     "end": 1318,
+     "label": "LAB_NAME",
+     "text": "לויקוציטים",
+     "group": "m63_7867",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-10-13"
+    },
+    {
+     "start": 1320,
+     "end": 1323,
+     "label": "LAB_VALUE",
+     "text": "8.8",
+     "group": "m63_7867",
+     "test": "wbc",
+     "gt_ref": "wbc@2024-10-13",
+     "unit": "K/µL",
+     "value_canonical": 8.8,
+     "value_as_written": 8.8
+    },
+    {
+     "start": 1324,
+     "end": 1329,
+     "label": "LAB_NAME",
+     "text": "טסיות",
+     "group": "m65_3722",
+     "test": "platelets",
+     "gt_ref": "platelets@2024-10-13"
+    },
+    {
+     "start": 1330,
+     "end": 1333,
+     "label": "LAB_VALUE",
+     "text": "296",
+     "group": "m65_3722",
+     "test": "platelets",
+     "gt_ref": "platelets@2024-10-13",
+     "unit": "K/µL",
+     "value_canonical": 296,
+     "value_as_written": 296.0
+    },
+    {
+     "start": 1343,
+     "end": 1370,
+     "label": "CKD_STAGE",
+     "text": "מחלת כליות כרונית שלב 3a A3",
+     "stage": "3a",
+     "albuminuria": "A3"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D008",
+   "date": "2024-12-27",
+   "department": "מעבדה קהילתית",
+   "doc_type": "lab_report",
+   "relevance": "renal",
+   "author": null,
+   "text": "מעבדה אזורית \"שירותי בריאות דמיון\" (סימולציה)\nנבדק/ת: מרדכי נחום\nנלקח: 27.12.24\nקריאטינין ......... 129 µmol/L   [44-97]  ↑\nאשלגן ......... 4.4 mmol/L   [3.5-5.1]\nהמוגלובין ......... 141 g/L   [120-160]\nגלוקוז בצום ......... 4.8 mmol/L   [3.9-5.5]\n",
+   "spans": [
+    {
+     "start": 71,
+     "end": 79,
+     "label": "DATE",
+     "text": "27.12.24",
+     "date": "2024-12-27",
+     "precision": "day",
+     "role": "specimen_date"
+    },
+    {
+     "start": 80,
+     "end": 89,
+     "label": "LAB_NAME",
+     "text": "קריאטינין",
+     "group": "k1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-12-27"
+    },
+    {
+     "start": 100,
+     "end": 103,
+     "label": "LAB_VALUE",
+     "text": "129",
+     "group": "k1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-12-27",
+     "unit": "µmol/L",
+     "value_canonical": 1.46,
+     "value_as_written": 129.0
+    },
+    {
+     "start": 104,
+     "end": 110,
+     "label": "LAB_UNIT",
+     "text": "µmol/L",
+     "group": "k1",
+     "test": "creatinine",
+     "unit": "µmol/L"
+    },
+    {
+     "start": 124,
+     "end": 129,
+     "label": "LAB_NAME",
+     "text": "אשלגן",
+     "group": "k4",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-12-27"
+    },
+    {
+     "start": 140,
+     "end": 143,
+     "label": "LAB_VALUE",
+     "text": "4.4",
+     "group": "k4",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-12-27",
+     "unit": "mmol/L",
+     "value_canonical": 4.4,
+     "value_as_written": 4.4
+    },
+    {
+     "start": 144,
+     "end": 150,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "k4",
+     "test": "potassium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 163,
+     "end": 172,
+     "label": "LAB_NAME",
+     "text": "המוגלובין",
+     "group": "k7",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-12-27"
+    },
+    {
+     "start": 183,
+     "end": 186,
+     "label": "LAB_VALUE",
+     "text": "141",
+     "group": "k7",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2024-12-27",
+     "unit": "g/L",
+     "value_canonical": 14.1,
+     "value_as_written": 141.0
+    },
+    {
+     "start": 187,
+     "end": 190,
+     "label": "LAB_UNIT",
+     "text": "g/L",
+     "group": "k7",
+     "test": "hemoglobin",
+     "unit": "g/L"
+    },
+    {
+     "start": 203,
+     "end": 214,
+     "label": "LAB_NAME",
+     "text": "גלוקוז בצום",
+     "group": "k10",
+     "test": "glucose",
+     "gt_ref": "glucose@2024-12-27"
+    },
+    {
+     "start": 225,
+     "end": 228,
+     "label": "LAB_VALUE",
+     "text": "4.8",
+     "group": "k10",
+     "test": "glucose",
+     "gt_ref": "glucose@2024-12-27",
+     "unit": "mmol/L",
+     "value_canonical": 87,
+     "value_as_written": 4.8
+    },
+    {
+     "start": 229,
+     "end": 235,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "k10",
+     "test": "glucose",
+     "unit": "mmol/L"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D009",
+   "date": "2025-04-03",
+   "department": "מעבדה קהילתית",
+   "doc_type": "lab_report",
+   "relevance": "renal",
+   "author": null,
+   "text": "מעבדה אזורית \"שירותי בריאות דמיון\" (סימולציה)\nנבדק/ת: מרדכי נחום\nנלקח: 03.04.25\nקריאטינין ......... 1.46 mg/dL   [0.50-1.10]  ↑\nקצב סינון ......... 53 mL/min/1.73m2   [60-200]  ↓\nאוריאה ......... 22.8 mmol/L   [5.4-16.1]  ↑\nנתרן ......... 142 mmol/L   [135-145]\nאשלגן ......... 4.5 mmol/L   [3.5-5.1]\nהמוגלובין בדם ......... 14.0 g/dL   [12.0-16.0]\nזרחן ......... 3.6 mg/dL   [2.5-4.5]\nאלבומין ......... 33 g/L   [35-50]  ↓\nיחס אלבומין/קריאטינין ......... 1065 mg/g   [0-30]  ↑\nטסיות ......... 313 K/µL   [150-450]\n",
+   "spans": [
+    {
+     "start": 71,
+     "end": 79,
+     "label": "DATE",
+     "text": "03.04.25",
+     "date": "2025-04-03",
+     "precision": "day",
+     "role": "specimen_date"
+    },
+    {
+     "start": 80,
+     "end": 89,
+     "label": "LAB_NAME",
+     "text": "קריאטינין",
+     "group": "k1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-04-03"
+    },
+    {
+     "start": 100,
+     "end": 104,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "k1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-04-03",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46
+    },
+    {
+     "start": 105,
+     "end": 110,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "k1",
+     "test": "creatinine",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 128,
+     "end": 137,
+     "label": "LAB_NAME",
+     "text": "קצב סינון",
+     "group": "k4",
+     "test": "egfr",
+     "gt_ref": "egfr@2025-04-03"
+    },
+    {
+     "start": 148,
+     "end": 150,
+     "label": "LAB_VALUE",
+     "text": "53",
+     "group": "k4",
+     "test": "egfr",
+     "gt_ref": "egfr@2025-04-03",
+     "unit": "mL/min/1.73m2",
+     "value_canonical": 53,
+     "value_as_written": 53.0
+    },
+    {
+     "start": 151,
+     "end": 164,
+     "label": "LAB_UNIT",
+     "text": "mL/min/1.73m2",
+     "group": "k4",
+     "test": "egfr",
+     "unit": "mL/min/1.73m2"
+    },
+    {
+     "start": 179,
+     "end": 185,
+     "label": "LAB_NAME",
+     "text": "אוריאה",
+     "group": "k7",
+     "test": "urea",
+     "gt_ref": "urea@2025-04-03"
+    },
+    {
+     "start": 196,
+     "end": 200,
+     "label": "LAB_VALUE",
+     "text": "22.8",
+     "group": "k7",
+     "test": "urea",
+     "gt_ref": "urea@2025-04-03",
+     "unit": "mmol/L",
+     "value_canonical": 64,
+     "value_as_written": 22.8
+    },
+    {
+     "start": 201,
+     "end": 207,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "k7",
+     "test": "urea",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 224,
+     "end": 228,
+     "label": "LAB_NAME",
+     "text": "נתרן",
+     "group": "k10",
+     "test": "sodium",
+     "gt_ref": "sodium@2025-04-03"
+    },
+    {
+     "start": 239,
+     "end": 242,
+     "label": "LAB_VALUE",
+     "text": "142",
+     "group": "k10",
+     "test": "sodium",
+     "gt_ref": "sodium@2025-04-03",
+     "unit": "mmol/L",
+     "value_canonical": 142,
+     "value_as_written": 142.0
+    },
+    {
+     "start": 243,
+     "end": 249,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "k10",
+     "test": "sodium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 262,
+     "end": 267,
+     "label": "LAB_NAME",
+     "text": "אשלגן",
+     "group": "k13",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-04-03"
+    },
+    {
+     "start": 278,
+     "end": 281,
+     "label": "LAB_VALUE",
+     "text": "4.5",
+     "group": "k13",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-04-03",
+     "unit": "mmol/L",
+     "value_canonical": 4.5,
+     "value_as_written": 4.5
+    },
+    {
+     "start": 282,
+     "end": 288,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "k13",
+     "test": "potassium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 301,
+     "end": 314,
+     "label": "LAB_NAME",
+     "text": "המוגלובין בדם",
+     "group": "k16",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-04-03"
+    },
+    {
+     "start": 325,
+     "end": 329,
+     "label": "LAB_VALUE",
+     "text": "14.0",
+     "group": "k16",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-04-03",
+     "unit": "g/dL",
+     "value_canonical": 14.0,
+     "value_as_written": 14.0
+    },
+    {
+     "start": 330,
+     "end": 334,
+     "label": "LAB_UNIT",
+     "text": "g/dL",
+     "group": "k16",
+     "test": "hemoglobin",
+     "unit": "g/dL"
+    },
+    {
+     "start": 349,
+     "end": 353,
+     "label": "LAB_NAME",
+     "text": "זרחן",
+     "group": "k19",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2025-04-03"
+    },
+    {
+     "start": 364,
+     "end": 367,
+     "label": "LAB_VALUE",
+     "text": "3.6",
+     "group": "k19",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2025-04-03",
+     "unit": "mg/dL",
+     "value_canonical": 3.6,
+     "value_as_written": 3.6
+    },
+    {
+     "start": 368,
+     "end": 373,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "k19",
+     "test": "phosphorus",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 386,
+     "end": 393,
+     "label": "LAB_NAME",
+     "text": "אלבומין",
+     "group": "k22",
+     "test": "albumin",
+     "gt_ref": "albumin@2025-04-03"
+    },
+    {
+     "start": 404,
+     "end": 406,
+     "label": "LAB_VALUE",
+     "text": "33",
+     "group": "k22",
+     "test": "albumin",
+     "gt_ref": "albumin@2025-04-03",
+     "unit": "g/L",
+     "value_canonical": 3.3,
+     "value_as_written": 33.0
+    },
+    {
+     "start": 407,
+     "end": 410,
+     "label": "LAB_UNIT",
+     "text": "g/L",
+     "group": "k22",
+     "test": "albumin",
+     "unit": "g/L"
+    },
+    {
+     "start": 424,
+     "end": 445,
+     "label": "LAB_NAME",
+     "text": "יחס אלבומין/קריאטינין",
+     "group": "k25",
+     "test": "uacr",
+     "gt_ref": "uacr@2025-04-03"
+    },
+    {
+     "start": 456,
+     "end": 460,
+     "label": "LAB_VALUE",
+     "text": "1065",
+     "group": "k25",
+     "test": "uacr",
+     "gt_ref": "uacr@2025-04-03",
+     "unit": "mg/g",
+     "value_canonical": 1065,
+     "value_as_written": 1065.0
+    },
+    {
+     "start": 461,
+     "end": 465,
+     "label": "LAB_UNIT",
+     "text": "mg/g",
+     "group": "k25",
+     "test": "uacr",
+     "unit": "mg/g"
+    },
+    {
+     "start": 478,
+     "end": 483,
+     "label": "LAB_NAME",
+     "text": "טסיות",
+     "group": "k28",
+     "test": "platelets",
+     "gt_ref": "platelets@2025-04-03"
+    },
+    {
+     "start": 494,
+     "end": 497,
+     "label": "LAB_VALUE",
+     "text": "313",
+     "group": "k28",
+     "test": "platelets",
+     "gt_ref": "platelets@2025-04-03",
+     "unit": "K/µL",
+     "value_canonical": 313,
+     "value_as_written": 313.0
+    },
+    {
+     "start": 498,
+     "end": 502,
+     "label": "LAB_UNIT",
+     "text": "K/µL",
+     "group": "k28",
+     "test": "platelets",
+     "unit": "K/µL"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D010",
+   "date": "2025-04-14",
+   "department": "מרפאה נפרולוגית",
+   "doc_type": "nephrology_visit",
+   "relevance": "renal",
+   "author": "ד\"ר נ. שגיא",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nסיכום ביקור רפואי\nשם יחידה: מרפאה נפרולוגית\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 66 | מין: זכר\nתאריך: 14/04/2025 שעה: 10:46 | מספר ביקור: 44837260\n------------------------------------------------------------\nאבחנות:\nקוד      | אבחנה\n583.9    | IGA NEPHROPATHY\nV15.89   | S/P HIP FRACTURE\n365.9    | GLAUCOMA\n272.4    | HYPERLIPIDEMIA\n434.91   | ACUTE ISCHEMIC STROKE (CVA) - S/P\n401.9    | ESSENTIAL HYPERTENSION\n585.3    | CHRONIC KIDNEY DISEASE (CKD)\n414.01   | CORONARY ARTERY DISEASE, S/P PCI\n\nתרופות קבועות:\n  NORVASC TAB 5 mg   5 mg   1X1 ביום\n  MICROPIRIN TAB 75 mg   75 mg   1X1 ביום\n  LIPITOR TAB 20 mg   20 mg   1X1 בערב\n  KINPEYGO CAP 4 mg   16 mg   1X1 ביום\n  FORXIGA TAB 10 mg   10 mg   1X1 ביום\n  XALATAN EYE DROPS   טיפה   1X1 בערב\n  OCSAAR TAB 50 mg   50 mg   1X1 ביום\n  CRESTOR TAB 10 mg   10 mg   1X1 בערב\n\nמדדים: לחץ דם 115/75, דופק 73, משקל 72 ק\"ג\n\nדיון:\nברקע: נפרופתיה מסוג IgA (אובחנה בביופסיה) שאובחנה לפני כ-1 שנים. בנוסף acute ischemic stroke (cva) - s/p, glaucoma, coronary artery disease, s/p pci. עבר: שבר צוואר ירך שמאל לאחר נפילה ב-2017. \n\nביקור מעקב. \n\nכעת גרד בעור לסירוגין.\n\nבדיקות מ-03/04/2025: hemoglobin14.0 ,Cr 1.46 (1.46 ב Dec 2024, ב-אוקטובר 2024 1.49) ,K+:4.5 (קודם בדצמבר 2024 4.4, ב-2024-10-13 4.3) ,Phosphorus3.6; UACR 1065; Platelets 313.\n\nלסיכום, CKD שלב 3a על רקע נפרופתיה מסוג IgA (אובחנה בביופסיה). יציבות בתפקודי הכליות.\n\nהמלצות:\n** ביקור חוזר בעוד 3 חודשים\n** מעבדה לפני הביקור הבא: תפקודי כליות, אלקטרוליטים, ספירה\n** אולטרסאונד כליות\n\nנרשם ע\"י: ד\"ר נ. שגיא, מרפאה נפרולוגית\n",
+   "spans": [
+    {
+     "start": 149,
+     "end": 159,
+     "label": "DATE",
+     "text": "14/04/2025",
+     "date": "2025-04-14",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 280,
+     "end": 285,
+     "label": "ICD",
+     "text": "583.9",
+     "icd": "583.9"
+    },
+    {
+     "start": 291,
+     "end": 306,
+     "label": "DIAGNOSIS",
+     "text": "IGA NEPHROPATHY",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 307,
+     "end": 313,
+     "label": "ICD",
+     "text": "V15.89",
+     "icd": "V15.89"
+    },
+    {
+     "start": 318,
+     "end": 334,
+     "label": "DIAGNOSIS",
+     "text": "S/P HIP FRACTURE",
+     "icd": "V15.89",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 335,
+     "end": 340,
+     "label": "ICD",
+     "text": "365.9",
+     "icd": "365.9"
+    },
+    {
+     "start": 346,
+     "end": 354,
+     "label": "DIAGNOSIS",
+     "text": "GLAUCOMA",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 355,
+     "end": 360,
+     "label": "ICD",
+     "text": "272.4",
+     "icd": "272.4"
+    },
+    {
+     "start": 366,
+     "end": 380,
+     "label": "DIAGNOSIS",
+     "text": "HYPERLIPIDEMIA",
+     "icd": "272.4",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 381,
+     "end": 387,
+     "label": "ICD",
+     "text": "434.91",
+     "icd": "434.91"
+    },
+    {
+     "start": 392,
+     "end": 425,
+     "label": "DIAGNOSIS",
+     "text": "ACUTE ISCHEMIC STROKE (CVA) - S/P",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 426,
+     "end": 431,
+     "label": "ICD",
+     "text": "401.9",
+     "icd": "401.9"
+    },
+    {
+     "start": 437,
+     "end": 459,
+     "label": "DIAGNOSIS",
+     "text": "ESSENTIAL HYPERTENSION",
+     "icd": "401.9",
+     "relevance": "related"
+    },
+    {
+     "start": 460,
+     "end": 465,
+     "label": "ICD",
+     "text": "585.3",
+     "icd": "585.3"
+    },
+    {
+     "start": 471,
+     "end": 499,
+     "label": "DIAGNOSIS",
+     "text": "CHRONIC KIDNEY DISEASE (CKD)",
+     "icd": "585.3",
+     "relevance": "renal"
+    },
+    {
+     "start": 500,
+     "end": 506,
+     "label": "ICD",
+     "text": "414.01",
+     "icd": "414.01"
+    },
+    {
+     "start": 511,
+     "end": 543,
+     "label": "DIAGNOSIS",
+     "text": "CORONARY ARTERY DISEASE, S/P PCI",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 562,
+     "end": 578,
+     "label": "DRUG",
+     "text": "NORVASC TAB 5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 581,
+     "end": 585,
+     "label": "DOSE",
+     "text": "5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 599,
+     "end": 619,
+     "label": "DRUG",
+     "text": "MICROPIRIN TAB 75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 622,
+     "end": 627,
+     "label": "DOSE",
+     "text": "75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 641,
+     "end": 658,
+     "label": "DRUG",
+     "text": "LIPITOR TAB 20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 661,
+     "end": 666,
+     "label": "DOSE",
+     "text": "20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 680,
+     "end": 697,
+     "label": "DRUG",
+     "text": "KINPEYGO CAP 4 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 700,
+     "end": 705,
+     "label": "DOSE",
+     "text": "16 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 719,
+     "end": 736,
+     "label": "DRUG",
+     "text": "FORXIGA TAB 10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 739,
+     "end": 744,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 758,
+     "end": 775,
+     "label": "DRUG",
+     "text": "XALATAN EYE DROPS",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 778,
+     "end": 782,
+     "label": "DOSE",
+     "text": "טיפה",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 796,
+     "end": 812,
+     "label": "DRUG",
+     "text": "OCSAAR TAB 50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 815,
+     "end": 820,
+     "label": "DOSE",
+     "text": "50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 834,
+     "end": 851,
+     "label": "DRUG",
+     "text": "CRESTOR TAB 10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 854,
+     "end": 859,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 886,
+     "end": 892,
+     "label": "VITAL",
+     "text": "115/75",
+     "vital": "bp"
+    },
+    {
+     "start": 928,
+     "end": 963,
+     "label": "DIAGNOSIS",
+     "text": "נפרופתיה מסוג IgA (אובחנה בביופסיה)",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 993,
+     "end": 1026,
+     "label": "DIAGNOSIS",
+     "text": "acute ischemic stroke (cva) - s/p",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1028,
+     "end": 1036,
+     "label": "DIAGNOSIS",
+     "text": "glaucoma",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1038,
+     "end": 1070,
+     "label": "DIAGNOSIS",
+     "text": "coronary artery disease, s/p pci",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 1077,
+     "end": 1113,
+     "label": "EVENT",
+     "text": "שבר צוואר ירך שמאל לאחר נפילה ב-2017",
+     "event": "hip_fracture",
+     "relevance": "unrelated",
+     "date": "2017-12-13",
+     "precision": "year"
+    },
+    {
+     "start": 1164,
+     "end": 1174,
+     "label": "DATE",
+     "text": "03/04/2025",
+     "date": "2025-04-03",
+     "role": "lab_date"
+    },
+    {
+     "start": 1176,
+     "end": 1186,
+     "label": "LAB_NAME",
+     "text": "hemoglobin",
+     "group": "m40_7193",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-04-03"
+    },
+    {
+     "start": 1186,
+     "end": 1190,
+     "label": "LAB_VALUE",
+     "text": "14.0",
+     "group": "m40_7193",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-04-03",
+     "unit": "g/dL",
+     "value_canonical": 14.0,
+     "value_as_written": 14.0
+    },
+    {
+     "start": 1192,
+     "end": 1194,
+     "label": "LAB_NAME",
+     "text": "Cr",
+     "group": "m42_4231",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-04-03"
+    },
+    {
+     "start": 1195,
+     "end": 1199,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "m42_4231",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-04-03",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46
+    },
+    {
+     "start": 1201,
+     "end": 1205,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "h44",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-12-27",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46,
+     "historical": true
+    },
+    {
+     "start": 1206,
+     "end": 1216,
+     "label": "DATE",
+     "text": "ב Dec 2024",
+     "group": "h44",
+     "date": "2024-12-27",
+     "precision": "month",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1218,
+     "end": 1232,
+     "label": "DATE",
+     "text": "ב-אוקטובר 2024",
+     "group": "h46",
+     "date": "2024-10-13",
+     "precision": "month",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1233,
+     "end": 1237,
+     "label": "LAB_VALUE",
+     "text": "1.49",
+     "group": "h46",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2024-10-13",
+     "unit": "mg/dL",
+     "value_canonical": 1.49,
+     "value_as_written": 1.49,
+     "historical": true
+    },
+    {
+     "start": 1240,
+     "end": 1242,
+     "label": "LAB_NAME",
+     "text": "K+",
+     "group": "m48_5212",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-04-03"
+    },
+    {
+     "start": 1243,
+     "end": 1246,
+     "label": "LAB_VALUE",
+     "text": "4.5",
+     "group": "m48_5212",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-04-03",
+     "unit": "mmol/L",
+     "value_canonical": 4.5,
+     "value_as_written": 4.5
+    },
+    {
+     "start": 1253,
+     "end": 1264,
+     "label": "DATE",
+     "text": "בדצמבר 2024",
+     "group": "h50",
+     "date": "2024-12-27",
+     "precision": "month",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1265,
+     "end": 1268,
+     "label": "LAB_VALUE",
+     "text": "4.4",
+     "group": "h50",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-12-27",
+     "unit": "mmol/L",
+     "value_canonical": 4.4,
+     "value_as_written": 4.4,
+     "historical": true
+    },
+    {
+     "start": 1270,
+     "end": 1282,
+     "label": "DATE",
+     "text": "ב-2024-10-13",
+     "group": "h52",
+     "date": "2024-10-13",
+     "precision": "day",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1283,
+     "end": 1286,
+     "label": "LAB_VALUE",
+     "text": "4.3",
+     "group": "h52",
+     "test": "potassium",
+     "gt_ref": "potassium@2024-10-13",
+     "unit": "mmol/L",
+     "value_canonical": 4.3,
+     "value_as_written": 4.3,
+     "historical": true
+    },
+    {
+     "start": 1289,
+     "end": 1299,
+     "label": "LAB_NAME",
+     "text": "Phosphorus",
+     "group": "m54_3082",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2025-04-03"
+    },
+    {
+     "start": 1299,
+     "end": 1302,
+     "label": "LAB_VALUE",
+     "text": "3.6",
+     "group": "m54_3082",
+     "test": "phosphorus",
+     "gt_ref": "phosphorus@2025-04-03",
+     "unit": "mg/dL",
+     "value_canonical": 3.6,
+     "value_as_written": 3.6
+    },
+    {
+     "start": 1304,
+     "end": 1308,
+     "label": "LAB_NAME",
+     "text": "UACR",
+     "group": "m56_4210",
+     "test": "uacr",
+     "gt_ref": "uacr@2025-04-03"
+    },
+    {
+     "start": 1309,
+     "end": 1313,
+     "label": "LAB_VALUE",
+     "text": "1065",
+     "group": "m56_4210",
+     "test": "uacr",
+     "gt_ref": "uacr@2025-04-03",
+     "unit": "mg/g",
+     "value_canonical": 1065,
+     "value_as_written": 1065.0
+    },
+    {
+     "start": 1315,
+     "end": 1324,
+     "label": "LAB_NAME",
+     "text": "Platelets",
+     "group": "m58_9594",
+     "test": "platelets",
+     "gt_ref": "platelets@2025-04-03"
+    },
+    {
+     "start": 1325,
+     "end": 1328,
+     "label": "LAB_VALUE",
+     "text": "313",
+     "group": "m58_9594",
+     "test": "platelets",
+     "gt_ref": "platelets@2025-04-03",
+     "unit": "K/µL",
+     "value_canonical": 313,
+     "value_as_written": 313.0
+    },
+    {
+     "start": 1339,
+     "end": 1349,
+     "label": "CKD_STAGE",
+     "text": "CKD שלב 3a",
+     "stage": "3a",
+     "albuminuria": "A3"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D011",
+   "date": "2025-08-03",
+   "department": "מרפאה נפרולוגית",
+   "doc_type": "nephrology_visit",
+   "relevance": "renal",
+   "author": "ד\"ר א. ברק",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nסיכום ביקור רפואי\nשם יחידה: מרפאה נפרולוגית\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 67 | מין: זכר\nתאריך: 03/08/2025 שעה: 11:23 | מספר ביקור: 44909541\n------------------------------------------------------------\nאבחנות:\nקוד      | אבחנה\n272.4    | HYPERLIPIDEMIA\nV15.89   | S/P HIP FRACTURE\n365.9    | GLAUCOMA\n414.01   | CORONARY ARTERY DISEASE, S/P PCI\n401.9    | ESSENTIAL HYPERTENSION\n583.9    | IGA NEPHROPATHY\n434.91   | ACUTE ISCHEMIC STROKE (CVA) - S/P\n585.3    | CHRONIC KIDNEY DISEASE (CKD)\n\nתרופות קבועות:\n  NORVASC TAB 5 mg   5 mg   1X1 ביום\n  MICROPIRIN TAB 75 mg   75 mg   1X1 ביום\n  LIPITOR TAB 20 mg   20 mg   1X1 בערב\n  KINPEYGO CAP 4 mg   16 mg   1X1 ביום\n  FORXIGA TAB 10 mg   10 mg   1X1 ביום\n  XALATAN EYE DROPS   טיפה   1X1 בערב\n  OCSAAR TAB 50 mg   50 mg   1X1 ביום\n  CRESTOR TAB 10 mg   10 mg   1X1 בערב\n\nמדדים: לחץ דם 129/79, דופק 65, משקל 61 ק\"ג\n\nדיון:\nרקע כולל נפרופתיה מסוג IgA (אובחנה בביופסיה) שאובחנה לפני כ-1 שנים. בנוסף acute ischemic stroke (cva) - s/p, coronary artery disease, s/p pci, glaucoma. ברקע גם החלפת מפרק ברך ימין ב-1998; שבר צוואר ירך שמאל לאחר נפילה ב-2017. \n\nביקור מעקב. \n\nמרגיש/ה טוב, ללא תלונות מיוחדות.\n\nבדיקות מ-יולי 2025:\nהמוגלובין בדם:13.9 g/dL\nקריאטינין בסרום 1.46 mg/dL (קודם ב03.04.25 1.46)\neGFR53\nאשלגן 4.4\nסידן-9.5 מ\"ג/ד\"ל\nאלבומין 3.5\nכולסטרול LDL-45\nטסיות 217\n\nלסיכום, CKD שלב 3a על רקע נפרופתיה מסוג IgA (אובחנה בביופסיה). יציבות בתפקודי הכליות.\n\nהמלצות:\n** איזון לחץ דם, יעד מתחת ל-130/80\n** יש להימנע מטיפול ב-NSAIDs\n\nנרשם ע\"י: ד\"ר א. ברק, מרפאה נפרולוגית\n",
+   "spans": [
+    {
+     "start": 149,
+     "end": 159,
+     "label": "DATE",
+     "text": "03/08/2025",
+     "date": "2025-08-03",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 280,
+     "end": 285,
+     "label": "ICD",
+     "text": "272.4",
+     "icd": "272.4"
+    },
+    {
+     "start": 291,
+     "end": 305,
+     "label": "DIAGNOSIS",
+     "text": "HYPERLIPIDEMIA",
+     "icd": "272.4",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 306,
+     "end": 312,
+     "label": "ICD",
+     "text": "V15.89",
+     "icd": "V15.89"
+    },
+    {
+     "start": 317,
+     "end": 333,
+     "label": "DIAGNOSIS",
+     "text": "S/P HIP FRACTURE",
+     "icd": "V15.89",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 334,
+     "end": 339,
+     "label": "ICD",
+     "text": "365.9",
+     "icd": "365.9"
+    },
+    {
+     "start": 345,
+     "end": 353,
+     "label": "DIAGNOSIS",
+     "text": "GLAUCOMA",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 354,
+     "end": 360,
+     "label": "ICD",
+     "text": "414.01",
+     "icd": "414.01"
+    },
+    {
+     "start": 365,
+     "end": 397,
+     "label": "DIAGNOSIS",
+     "text": "CORONARY ARTERY DISEASE, S/P PCI",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 398,
+     "end": 403,
+     "label": "ICD",
+     "text": "401.9",
+     "icd": "401.9"
+    },
+    {
+     "start": 409,
+     "end": 431,
+     "label": "DIAGNOSIS",
+     "text": "ESSENTIAL HYPERTENSION",
+     "icd": "401.9",
+     "relevance": "related"
+    },
+    {
+     "start": 432,
+     "end": 437,
+     "label": "ICD",
+     "text": "583.9",
+     "icd": "583.9"
+    },
+    {
+     "start": 443,
+     "end": 458,
+     "label": "DIAGNOSIS",
+     "text": "IGA NEPHROPATHY",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 459,
+     "end": 465,
+     "label": "ICD",
+     "text": "434.91",
+     "icd": "434.91"
+    },
+    {
+     "start": 470,
+     "end": 503,
+     "label": "DIAGNOSIS",
+     "text": "ACUTE ISCHEMIC STROKE (CVA) - S/P",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 504,
+     "end": 509,
+     "label": "ICD",
+     "text": "585.3",
+     "icd": "585.3"
+    },
+    {
+     "start": 515,
+     "end": 543,
+     "label": "DIAGNOSIS",
+     "text": "CHRONIC KIDNEY DISEASE (CKD)",
+     "icd": "585.3",
+     "relevance": "renal"
+    },
+    {
+     "start": 562,
+     "end": 578,
+     "label": "DRUG",
+     "text": "NORVASC TAB 5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 581,
+     "end": 585,
+     "label": "DOSE",
+     "text": "5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 599,
+     "end": 619,
+     "label": "DRUG",
+     "text": "MICROPIRIN TAB 75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 622,
+     "end": 627,
+     "label": "DOSE",
+     "text": "75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 641,
+     "end": 658,
+     "label": "DRUG",
+     "text": "LIPITOR TAB 20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 661,
+     "end": 666,
+     "label": "DOSE",
+     "text": "20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 680,
+     "end": 697,
+     "label": "DRUG",
+     "text": "KINPEYGO CAP 4 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 700,
+     "end": 705,
+     "label": "DOSE",
+     "text": "16 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 719,
+     "end": 736,
+     "label": "DRUG",
+     "text": "FORXIGA TAB 10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 739,
+     "end": 744,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 758,
+     "end": 775,
+     "label": "DRUG",
+     "text": "XALATAN EYE DROPS",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 778,
+     "end": 782,
+     "label": "DOSE",
+     "text": "טיפה",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 796,
+     "end": 812,
+     "label": "DRUG",
+     "text": "OCSAAR TAB 50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 815,
+     "end": 820,
+     "label": "DOSE",
+     "text": "50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 834,
+     "end": 851,
+     "label": "DRUG",
+     "text": "CRESTOR TAB 10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 854,
+     "end": 859,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 886,
+     "end": 892,
+     "label": "VITAL",
+     "text": "129/79",
+     "vital": "bp"
+    },
+    {
+     "start": 931,
+     "end": 966,
+     "label": "DIAGNOSIS",
+     "text": "נפרופתיה מסוג IgA (אובחנה בביופסיה)",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 996,
+     "end": 1029,
+     "label": "DIAGNOSIS",
+     "text": "acute ischemic stroke (cva) - s/p",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1031,
+     "end": 1063,
+     "label": "DIAGNOSIS",
+     "text": "coronary artery disease, s/p pci",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 1065,
+     "end": 1073,
+     "label": "DIAGNOSIS",
+     "text": "glaucoma",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1083,
+     "end": 1109,
+     "label": "EVENT",
+     "text": "החלפת מפרק ברך ימין ב-1998",
+     "event": "knee",
+     "relevance": "unrelated",
+     "date": "1998-12-07",
+     "precision": "year"
+    },
+    {
+     "start": 1111,
+     "end": 1147,
+     "label": "EVENT",
+     "text": "שבר צוואר ירך שמאל לאחר נפילה ב-2017",
+     "event": "hip_fracture",
+     "relevance": "unrelated",
+     "date": "2017-12-13",
+     "precision": "year"
+    },
+    {
+     "start": 1208,
+     "end": 1217,
+     "label": "DATE",
+     "text": "יולי 2025",
+     "date": "2025-07-22",
+     "role": "lab_date"
+    },
+    {
+     "start": 1219,
+     "end": 1232,
+     "label": "LAB_NAME",
+     "text": "המוגלובין בדם",
+     "group": "m41_7513",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-07-22"
+    },
+    {
+     "start": 1233,
+     "end": 1237,
+     "label": "LAB_VALUE",
+     "text": "13.9",
+     "group": "m41_7513",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-07-22",
+     "unit": "g/dL",
+     "value_canonical": 13.9,
+     "value_as_written": 13.9
+    },
+    {
+     "start": 1238,
+     "end": 1242,
+     "label": "LAB_UNIT",
+     "text": "g/dL",
+     "group": "m41_7513",
+     "test": "hemoglobin",
+     "unit": "g/dL"
+    },
+    {
+     "start": 1243,
+     "end": 1258,
+     "label": "LAB_NAME",
+     "text": "קריאטינין בסרום",
+     "group": "m44_9699",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-07-22"
+    },
+    {
+     "start": 1259,
+     "end": 1263,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "m44_9699",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-07-22",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46
+    },
+    {
+     "start": 1264,
+     "end": 1269,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "m44_9699",
+     "test": "creatinine",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 1276,
+     "end": 1285,
+     "label": "DATE",
+     "text": "ב03.04.25",
+     "group": "h47",
+     "date": "2025-04-03",
+     "precision": "day",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1286,
+     "end": 1290,
+     "label": "LAB_VALUE",
+     "text": "1.46",
+     "group": "h47",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-04-03",
+     "unit": "mg/dL",
+     "value_canonical": 1.46,
+     "value_as_written": 1.46,
+     "historical": true
+    },
+    {
+     "start": 1292,
+     "end": 1296,
+     "label": "LAB_NAME",
+     "text": "eGFR",
+     "group": "m49_3233",
+     "test": "egfr",
+     "gt_ref": "egfr@2025-07-22"
+    },
+    {
+     "start": 1296,
+     "end": 1298,
+     "label": "LAB_VALUE",
+     "text": "53",
+     "group": "m49_3233",
+     "test": "egfr",
+     "gt_ref": "egfr@2025-07-22",
+     "unit": "mL/min/1.73m2",
+     "value_canonical": 53,
+     "value_as_written": 53.0
+    },
+    {
+     "start": 1299,
+     "end": 1304,
+     "label": "LAB_NAME",
+     "text": "אשלגן",
+     "group": "m51_8872",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-07-22"
+    },
+    {
+     "start": 1305,
+     "end": 1308,
+     "label": "LAB_VALUE",
+     "text": "4.4",
+     "group": "m51_8872",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-07-22",
+     "unit": "mmol/L",
+     "value_canonical": 4.4,
+     "value_as_written": 4.4
+    },
+    {
+     "start": 1309,
+     "end": 1313,
+     "label": "LAB_NAME",
+     "text": "סידן",
+     "group": "m53_3091",
+     "test": "calcium",
+     "gt_ref": "calcium@2025-07-22"
+    },
+    {
+     "start": 1314,
+     "end": 1317,
+     "label": "LAB_VALUE",
+     "text": "9.5",
+     "group": "m53_3091",
+     "test": "calcium",
+     "gt_ref": "calcium@2025-07-22",
+     "unit": "mg/dL",
+     "value_canonical": 9.5,
+     "value_as_written": 9.5
+    },
+    {
+     "start": 1318,
+     "end": 1325,
+     "label": "LAB_UNIT",
+     "text": "מ\"ג/ד\"ל",
+     "group": "m53_3091",
+     "test": "calcium",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 1326,
+     "end": 1333,
+     "label": "LAB_NAME",
+     "text": "אלבומין",
+     "group": "m56_5444",
+     "test": "albumin",
+     "gt_ref": "albumin@2025-07-22"
+    },
+    {
+     "start": 1334,
+     "end": 1337,
+     "label": "LAB_VALUE",
+     "text": "3.5",
+     "group": "m56_5444",
+     "test": "albumin",
+     "gt_ref": "albumin@2025-07-22",
+     "unit": "g/dL",
+     "value_canonical": 3.5,
+     "value_as_written": 3.5
+    },
+    {
+     "start": 1338,
+     "end": 1350,
+     "label": "LAB_NAME",
+     "text": "כולסטרול LDL",
+     "group": "m58_9662",
+     "test": "ldl",
+     "gt_ref": "ldl@2025-07-22"
+    },
+    {
+     "start": 1351,
+     "end": 1353,
+     "label": "LAB_VALUE",
+     "text": "45",
+     "group": "m58_9662",
+     "test": "ldl",
+     "gt_ref": "ldl@2025-07-22",
+     "unit": "mg/dL",
+     "value_canonical": 45,
+     "value_as_written": 45.0
+    },
+    {
+     "start": 1354,
+     "end": 1359,
+     "label": "LAB_NAME",
+     "text": "טסיות",
+     "group": "m60_6228",
+     "test": "platelets",
+     "gt_ref": "platelets@2025-07-22"
+    },
+    {
+     "start": 1360,
+     "end": 1363,
+     "label": "LAB_VALUE",
+     "text": "217",
+     "group": "m60_6228",
+     "test": "platelets",
+     "gt_ref": "platelets@2025-07-22",
+     "unit": "K/µL",
+     "value_canonical": 217,
+     "value_as_written": 217.0
+    },
+    {
+     "start": 1373,
+     "end": 1383,
+     "label": "CKD_STAGE",
+     "text": "CKD שלב 3a",
+     "stage": "3a",
+     "albuminuria": "A3"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D012",
+   "date": "2025-09-14",
+   "department": "מעבדה קהילתית",
+   "doc_type": "lab_report",
+   "relevance": "renal",
+   "author": null,
+   "text": "מעבדה אזורית \"שירותי בריאות דמיון\" (סימולציה)\nנבדק/ת: מרדכי נחום\nנלקח: 14.09.25\nקריאטינין בסרום ......... 139 µmol/L   [44-97]  ↑\nאשלגן ......... 4.2 mmol/L   [3.5-5.1]\nהמוגלובין ......... 143 g/L   [120-160]\nסוכר בצום ......... 5.5 mmol/L   [3.9-5.5]\n",
+   "spans": [
+    {
+     "start": 71,
+     "end": 79,
+     "label": "DATE",
+     "text": "14.09.25",
+     "date": "2025-09-14",
+     "precision": "day",
+     "role": "specimen_date"
+    },
+    {
+     "start": 80,
+     "end": 95,
+     "label": "LAB_NAME",
+     "text": "קריאטינין בסרום",
+     "group": "k1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-09-14"
+    },
+    {
+     "start": 106,
+     "end": 109,
+     "label": "LAB_VALUE",
+     "text": "139",
+     "group": "k1",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-09-14",
+     "unit": "µmol/L",
+     "value_canonical": 1.57,
+     "value_as_written": 139.0
+    },
+    {
+     "start": 110,
+     "end": 116,
+     "label": "LAB_UNIT",
+     "text": "µmol/L",
+     "group": "k1",
+     "test": "creatinine",
+     "unit": "µmol/L"
+    },
+    {
+     "start": 130,
+     "end": 135,
+     "label": "LAB_NAME",
+     "text": "אשלגן",
+     "group": "k4",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-09-14"
+    },
+    {
+     "start": 146,
+     "end": 149,
+     "label": "LAB_VALUE",
+     "text": "4.2",
+     "group": "k4",
+     "test": "potassium",
+     "gt_ref": "potassium@2025-09-14",
+     "unit": "mmol/L",
+     "value_canonical": 4.2,
+     "value_as_written": 4.2
+    },
+    {
+     "start": 150,
+     "end": 156,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "k4",
+     "test": "potassium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 169,
+     "end": 178,
+     "label": "LAB_NAME",
+     "text": "המוגלובין",
+     "group": "k7",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-09-14"
+    },
+    {
+     "start": 189,
+     "end": 192,
+     "label": "LAB_VALUE",
+     "text": "143",
+     "group": "k7",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2025-09-14",
+     "unit": "g/L",
+     "value_canonical": 14.3,
+     "value_as_written": 143.0
+    },
+    {
+     "start": 193,
+     "end": 196,
+     "label": "LAB_UNIT",
+     "text": "g/L",
+     "group": "k7",
+     "test": "hemoglobin",
+     "unit": "g/L"
+    },
+    {
+     "start": 209,
+     "end": 218,
+     "label": "LAB_NAME",
+     "text": "סוכר בצום",
+     "group": "k10",
+     "test": "glucose",
+     "gt_ref": "glucose@2025-09-14"
+    },
+    {
+     "start": 229,
+     "end": 232,
+     "label": "LAB_VALUE",
+     "text": "5.5",
+     "group": "k10",
+     "test": "glucose",
+     "gt_ref": "glucose@2025-09-14",
+     "unit": "mmol/L",
+     "value_canonical": 99,
+     "value_as_written": 5.5
+    },
+    {
+     "start": 233,
+     "end": 239,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "k10",
+     "test": "glucose",
+     "unit": "mmol/L"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D013",
+   "date": "2026-01-17",
+   "department": "מרפאת עיניים",
+   "doc_type": "clinic_note",
+   "relevance": "unrelated",
+   "author": "ד\"ר ס. נאסר",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nסיכום ביקור\nשם יחידה: מרפאת עיניים\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 67 | מין: זכר\nתאריך: 17/01/2026 שעה: 11:17 | מספר ביקור: 44914752\n------------------------------------------------------------\nאבחנה: CATARACT\nלאחר ניתוח פאקו + IOL עין ימין. חדות ראיה 6/9. לחץ תוך עיני תקין.\nחתימה: ד\"ר ס. נאסר\n",
+   "spans": [
+    {
+     "start": 140,
+     "end": 150,
+     "label": "DATE",
+     "text": "17/01/2026",
+     "date": "2026-01-17",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 253,
+     "end": 261,
+     "label": "DIAGNOSIS",
+     "text": "CATARACT",
+     "icd": "366.9",
+     "relevance": "unrelated"
+    }
+   ]
+  },
+  {
+   "doc_id": "P131-D014",
+   "date": "2026-10-08",
+   "department": "מרפאה נפרולוגית",
+   "doc_type": "nephrology_visit",
+   "relevance": "renal",
+   "author": "ד\"ר א. ברק",
+   "text": "המרכז הרפואי \"גליל-ים\" (סימולציה)\nסיכום ביקור רפואי\nשם יחידה: מרפאה נפרולוגית\nשם: מרדכי נחום | ת.ז.: 000548987 (פיקטיבי) | גיל: 68 | מין: זכר\nתאריך: 08/10/2026 שעה: 13:17 | מספר ביקור: 44959036\n------------------------------------------------------------\nאבחנות:\nקוד      | אבחנה\nV15.89   | S/P HIP FRACTURE\n401.9    | ESSENTIAL HYPERTENSION\n585.9    | CHRONIC KIDNEY DISEASE (CKD)\n583.9    | IGA NEPHROPATHY\n272.4    | HYPERLIPIDEMIA\n434.91   | ACUTE ISCHEMIC STROKE (CVA) - S/P\n365.9    | GLAUCOMA\n414.01   | CORONARY ARTERY DISEASE, S/P PCI\n\nתרופות קבועות:\n  NORVASC TAB 5 mg   5 mg   1X1 ביום\n  MICROPIRIN TAB 75 mg   75 mg   1X1 ביום\n  LIPITOR TAB 20 mg   20 mg   1X1 בערב\n  KINPEYGO CAP 4 mg   16 mg   1X1 ביום\n  FORXIGA TAB 10 mg   10 mg   1X1 ביום\n  XALATAN EYE DROPS   טיפה   1X1 בערב\n  OCSAAR TAB 50 mg   50 mg   1X1 ביום\n  CRESTOR TAB 10 mg   10 mg   1X1 בערב\n\nמדדים: לחץ דם 159/80, דופק 85, משקל 86 ק\"ג\n\nדיון:\nברקע: נפרופתיה מסוג IgA (אובחנה בביופסיה) שאובחנה לפני כ-2 שנים. בנוסף coronary artery disease, s/p pci, essential hypertension, acute ischemic stroke (cva) - s/p. ברקע גם כריתת כיס מרה לפרוסקופית ב-2008; תיקון בקע מפשעתי ב-2022; ניתוח קטרקט עין ימין ב-2026. \n\nביקור מעקב. ברקע מאז הביקור הקודם: ניתוח קטרקט. \n\nהתכווצויות שרירים בלילה.\n\nבדיקות מ-Sep 2026: HGB-13.9, Creatinine:1.58 (היה ב 2025-09-14 1.57), UREA:67, K+-4.4 mmol/L ,HCO3 27, Ca-9.4 mg/dL; iPTH 84, WBC 5.7 K/µL.\n\nלסיכום, מחלת כליות כרונית שלב 3a A3 על רקע נפרופתיה מסוג IgA (אובחנה בביופסיה). יציבות בתפקודי הכליות.\n\nהמלצות:\n** ביקור חוזר בעוד 3 חודשים\n** איזון לחץ דם, יעד מתחת ל-130/80\n** יש להימנע מטיפול ב-NSAIDs\n\nנרשם ע\"י: ד\"ר א. ברק, מרפאה נפרולוגית\n",
+   "spans": [
+    {
+     "start": 149,
+     "end": 159,
+     "label": "DATE",
+     "text": "08/10/2026",
+     "date": "2026-10-08",
+     "precision": "day",
+     "role": "document_date"
+    },
+    {
+     "start": 280,
+     "end": 286,
+     "label": "ICD",
+     "text": "V15.89",
+     "icd": "V15.89"
+    },
+    {
+     "start": 291,
+     "end": 307,
+     "label": "DIAGNOSIS",
+     "text": "S/P HIP FRACTURE",
+     "icd": "V15.89",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 308,
+     "end": 313,
+     "label": "ICD",
+     "text": "401.9",
+     "icd": "401.9"
+    },
+    {
+     "start": 319,
+     "end": 341,
+     "label": "DIAGNOSIS",
+     "text": "ESSENTIAL HYPERTENSION",
+     "icd": "401.9",
+     "relevance": "related"
+    },
+    {
+     "start": 342,
+     "end": 347,
+     "label": "ICD",
+     "text": "585.9",
+     "icd": "585.9"
+    },
+    {
+     "start": 353,
+     "end": 381,
+     "label": "DIAGNOSIS",
+     "text": "CHRONIC KIDNEY DISEASE (CKD)",
+     "icd": "585.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 382,
+     "end": 387,
+     "label": "ICD",
+     "text": "583.9",
+     "icd": "583.9"
+    },
+    {
+     "start": 393,
+     "end": 408,
+     "label": "DIAGNOSIS",
+     "text": "IGA NEPHROPATHY",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 409,
+     "end": 414,
+     "label": "ICD",
+     "text": "272.4",
+     "icd": "272.4"
+    },
+    {
+     "start": 420,
+     "end": 434,
+     "label": "DIAGNOSIS",
+     "text": "HYPERLIPIDEMIA",
+     "icd": "272.4",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 435,
+     "end": 441,
+     "label": "ICD",
+     "text": "434.91",
+     "icd": "434.91"
+    },
+    {
+     "start": 446,
+     "end": 479,
+     "label": "DIAGNOSIS",
+     "text": "ACUTE ISCHEMIC STROKE (CVA) - S/P",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 480,
+     "end": 485,
+     "label": "ICD",
+     "text": "365.9",
+     "icd": "365.9"
+    },
+    {
+     "start": 491,
+     "end": 499,
+     "label": "DIAGNOSIS",
+     "text": "GLAUCOMA",
+     "icd": "365.9",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 500,
+     "end": 506,
+     "label": "ICD",
+     "text": "414.01",
+     "icd": "414.01"
+    },
+    {
+     "start": 511,
+     "end": 543,
+     "label": "DIAGNOSIS",
+     "text": "CORONARY ARTERY DISEASE, S/P PCI",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 562,
+     "end": 578,
+     "label": "DRUG",
+     "text": "NORVASC TAB 5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 581,
+     "end": 585,
+     "label": "DOSE",
+     "text": "5 mg",
+     "drug": "amlodipine"
+    },
+    {
+     "start": 599,
+     "end": 619,
+     "label": "DRUG",
+     "text": "MICROPIRIN TAB 75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 622,
+     "end": 627,
+     "label": "DOSE",
+     "text": "75 mg",
+     "drug": "aspirin"
+    },
+    {
+     "start": 641,
+     "end": 658,
+     "label": "DRUG",
+     "text": "LIPITOR TAB 20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 661,
+     "end": 666,
+     "label": "DOSE",
+     "text": "20 mg",
+     "drug": "atorvastatin"
+    },
+    {
+     "start": 680,
+     "end": 697,
+     "label": "DRUG",
+     "text": "KINPEYGO CAP 4 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 700,
+     "end": 705,
+     "label": "DOSE",
+     "text": "16 mg",
+     "drug": "budesonide"
+    },
+    {
+     "start": 719,
+     "end": 736,
+     "label": "DRUG",
+     "text": "FORXIGA TAB 10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 739,
+     "end": 744,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "dapagliflozin"
+    },
+    {
+     "start": 758,
+     "end": 775,
+     "label": "DRUG",
+     "text": "XALATAN EYE DROPS",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 778,
+     "end": 782,
+     "label": "DOSE",
+     "text": "טיפה",
+     "drug": "latanoprost"
+    },
+    {
+     "start": 796,
+     "end": 812,
+     "label": "DRUG",
+     "text": "OCSAAR TAB 50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 815,
+     "end": 820,
+     "label": "DOSE",
+     "text": "50 mg",
+     "drug": "losartan"
+    },
+    {
+     "start": 834,
+     "end": 851,
+     "label": "DRUG",
+     "text": "CRESTOR TAB 10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 854,
+     "end": 859,
+     "label": "DOSE",
+     "text": "10 mg",
+     "drug": "rosuvastatin"
+    },
+    {
+     "start": 886,
+     "end": 892,
+     "label": "VITAL",
+     "text": "159/80",
+     "vital": "bp"
+    },
+    {
+     "start": 928,
+     "end": 963,
+     "label": "DIAGNOSIS",
+     "text": "נפרופתיה מסוג IgA (אובחנה בביופסיה)",
+     "icd": "583.9",
+     "relevance": "renal"
+    },
+    {
+     "start": 993,
+     "end": 1025,
+     "label": "DIAGNOSIS",
+     "text": "coronary artery disease, s/p pci",
+     "icd": "414.01",
+     "relevance": "related"
+    },
+    {
+     "start": 1027,
+     "end": 1049,
+     "label": "DIAGNOSIS",
+     "text": "essential hypertension",
+     "icd": "401.9",
+     "relevance": "related"
+    },
+    {
+     "start": 1051,
+     "end": 1084,
+     "label": "DIAGNOSIS",
+     "text": "acute ischemic stroke (cva) - s/p",
+     "icd": "434.91",
+     "relevance": "unrelated"
+    },
+    {
+     "start": 1094,
+     "end": 1125,
+     "label": "EVENT",
+     "text": "כריתת כיס מרה לפרוסקופית ב-2008",
+     "event": "cholecystectomy",
+     "relevance": "unrelated",
+     "date": "2008-02-04",
+     "precision": "year"
+    },
+    {
+     "start": 1127,
+     "end": 1150,
+     "label": "EVENT",
+     "text": "תיקון בקע מפשעתי ב-2022",
+     "event": "hernia",
+     "relevance": "unrelated",
+     "date": "2022-08-10",
+     "precision": "year"
+    },
+    {
+     "start": 1152,
+     "end": 1179,
+     "label": "EVENT",
+     "text": "ניתוח קטרקט עין ימין ב-2026",
+     "event": "cataract",
+     "relevance": "unrelated",
+     "date": "2026-01-17",
+     "precision": "year"
+    },
+    {
+     "start": 1195,
+     "end": 1229,
+     "label": "EVENT",
+     "text": "ברקע מאז הביקור הקודם: ניתוח קטרקט",
+     "event": "cataract",
+     "relevance": "unrelated",
+     "date": "2026-01-17",
+     "precision": "none"
+    },
+    {
+     "start": 1268,
+     "end": 1276,
+     "label": "DATE",
+     "text": "Sep 2026",
+     "date": "2026-09-30",
+     "role": "lab_date"
+    },
+    {
+     "start": 1278,
+     "end": 1281,
+     "label": "LAB_NAME",
+     "text": "HGB",
+     "group": "m43_8413",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2026-09-30"
+    },
+    {
+     "start": 1282,
+     "end": 1286,
+     "label": "LAB_VALUE",
+     "text": "13.9",
+     "group": "m43_8413",
+     "test": "hemoglobin",
+     "gt_ref": "hemoglobin@2026-09-30",
+     "unit": "g/dL",
+     "value_canonical": 13.9,
+     "value_as_written": 13.9
+    },
+    {
+     "start": 1288,
+     "end": 1298,
+     "label": "LAB_NAME",
+     "text": "Creatinine",
+     "group": "m45_8544",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2026-09-30"
+    },
+    {
+     "start": 1299,
+     "end": 1303,
+     "label": "LAB_VALUE",
+     "text": "1.58",
+     "group": "m45_8544",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2026-09-30",
+     "unit": "mg/dL",
+     "value_canonical": 1.58,
+     "value_as_written": 1.58
+    },
+    {
+     "start": 1309,
+     "end": 1321,
+     "label": "DATE",
+     "text": "ב 2025-09-14",
+     "group": "h47",
+     "date": "2025-09-14",
+     "precision": "day",
+     "role": "historical_lab_date"
+    },
+    {
+     "start": 1322,
+     "end": 1326,
+     "label": "LAB_VALUE",
+     "text": "1.57",
+     "group": "h47",
+     "test": "creatinine",
+     "gt_ref": "creatinine@2025-09-14",
+     "unit": "mg/dL",
+     "value_canonical": 1.57,
+     "value_as_written": 1.57,
+     "historical": true
+    },
+    {
+     "start": 1329,
+     "end": 1333,
+     "label": "LAB_NAME",
+     "text": "UREA",
+     "group": "m49_9257",
+     "test": "urea",
+     "gt_ref": "urea@2026-09-30"
+    },
+    {
+     "start": 1334,
+     "end": 1336,
+     "label": "LAB_VALUE",
+     "text": "67",
+     "group": "m49_9257",
+     "test": "urea",
+     "gt_ref": "urea@2026-09-30",
+     "unit": "mg/dL",
+     "value_canonical": 67,
+     "value_as_written": 67.0
+    },
+    {
+     "start": 1338,
+     "end": 1340,
+     "label": "LAB_NAME",
+     "text": "K+",
+     "group": "m51_8301",
+     "test": "potassium",
+     "gt_ref": "potassium@2026-09-30"
+    },
+    {
+     "start": 1341,
+     "end": 1344,
+     "label": "LAB_VALUE",
+     "text": "4.4",
+     "group": "m51_8301",
+     "test": "potassium",
+     "gt_ref": "potassium@2026-09-30",
+     "unit": "mmol/L",
+     "value_canonical": 4.4,
+     "value_as_written": 4.4
+    },
+    {
+     "start": 1345,
+     "end": 1351,
+     "label": "LAB_UNIT",
+     "text": "mmol/L",
+     "group": "m51_8301",
+     "test": "potassium",
+     "unit": "mmol/L"
+    },
+    {
+     "start": 1353,
+     "end": 1357,
+     "label": "LAB_NAME",
+     "text": "HCO3",
+     "group": "m54_6658",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2026-09-30"
+    },
+    {
+     "start": 1358,
+     "end": 1360,
+     "label": "LAB_VALUE",
+     "text": "27",
+     "group": "m54_6658",
+     "test": "bicarbonate",
+     "gt_ref": "bicarbonate@2026-09-30",
+     "unit": "mmol/L",
+     "value_canonical": 27,
+     "value_as_written": 27.0
+    },
+    {
+     "start": 1362,
+     "end": 1364,
+     "label": "LAB_NAME",
+     "text": "Ca",
+     "group": "m56_7683",
+     "test": "calcium",
+     "gt_ref": "calcium@2026-09-30"
+    },
+    {
+     "start": 1365,
+     "end": 1368,
+     "label": "LAB_VALUE",
+     "text": "9.4",
+     "group": "m56_7683",
+     "test": "calcium",
+     "gt_ref": "calcium@2026-09-30",
+     "unit": "mg/dL",
+     "value_canonical": 9.4,
+     "value_as_written": 9.4
+    },
+    {
+     "start": 1369,
+     "end": 1374,
+     "label": "LAB_UNIT",
+     "text": "mg/dL",
+     "group": "m56_7683",
+     "test": "calcium",
+     "unit": "mg/dL"
+    },
+    {
+     "start": 1376,
+     "end": 1380,
+     "label": "LAB_NAME",
+     "text": "iPTH",
+     "group": "m59_8501",
+     "test": "pth",
+     "gt_ref": "pth@2026-09-30"
+    },
+    {
+     "start": 1381,
+     "end": 1383,
+     "label": "LAB_VALUE",
+     "text": "84",
+     "group": "m59_8501",
+     "test": "pth",
+     "gt_ref": "pth@2026-09-30",
+     "unit": "pg/mL",
+     "value_canonical": 84,
+     "value_as_written": 84.0
+    },
+    {
+     "start": 1385,
+     "end": 1388,
+     "label": "LAB_NAME",
+     "text": "WBC",
+     "group": "m61_1480",
+     "test": "wbc",
+     "gt_ref": "wbc@2026-09-30"
+    },
+    {
+     "start": 1389,
+     "end": 1392,
+     "label": "LAB_VALUE",
+     "text": "5.7",
+     "group": "m61_1480",
+     "test": "wbc",
+     "gt_ref": "wbc@2026-09-30",
+     "unit": "K/µL",
+     "value_canonical": 5.7,
+     "value_as_written": 5.7
+    },
+    {
+     "start": 1393,
+     "end": 1397,
+     "label": "LAB_UNIT",
+     "text": "K/µL",
+     "group": "m61_1480",
+     "test": "wbc",
+     "unit": "K/µL"
+    },
+    {
+     "start": 1408,
+     "end": 1435,
+     "label": "CKD_STAGE",
+     "text": "מחלת כליות כרונית שלב 3a A3",
+     "stage": "3a",
+     "albuminuria": "A3"
+    }
+   ]
+  }
+ ],
+ "ground_truth": {
+  "primary_renal_diagnosis": {
+   "key": "iga",
+   "he": "נפרופתיה מסוג IgA (אובחנה בביופסיה)",
+   "onset_year": 2024
+  },
+  "ckd_stage_at_last_visit": "3a",
+  "dialysis_start": null,
+  "diagnoses": [
+   {
+    "name": "IGA NEPHROPATHY",
+    "icd": "583.9",
+    "relevance": "renal"
+   },
+   {
+    "name": "CORONARY ARTERY DISEASE, S/P PCI",
+    "icd": "414.01",
+    "relevance": "related"
+   },
+   {
+    "name": "HYPERLIPIDEMIA",
+    "icd": "272.4",
+    "relevance": "unrelated"
+   },
+   {
+    "name": "ACUTE ISCHEMIC STROKE (CVA) - S/P",
+    "icd": "434.91",
+    "relevance": "unrelated"
+   },
+   {
+    "name": "GLAUCOMA",
+    "icd": "365.9",
+    "relevance": "unrelated"
+   },
+   {
+    "name": "ESSENTIAL HYPERTENSION",
+    "icd": "401.9",
+    "relevance": "related"
+   }
+  ],
+  "medications": [
+   {
+    "key": "amlodipine",
+    "brand": "NORVASC TAB 5 mg",
+    "generic": "amlodipine",
+    "dose": "5 mg",
+    "frequency": "1X1 ביום",
+    "indication": "יתר לחץ דם",
+    "start": "2017-02-18",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   },
+   {
+    "key": "aspirin",
+    "brand": "MICROPIRIN TAB 75 mg",
+    "generic": "aspirin",
+    "dose": "75 mg",
+    "frequency": "1X1 ביום",
+    "indication": "מניעה שניונית",
+    "start": "2015-11-26",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   },
+   {
+    "key": "atorvastatin",
+    "brand": "LIPITOR TAB 20 mg",
+    "generic": "atorvastatin",
+    "dose": "20 mg",
+    "frequency": "1X1 בערב",
+    "indication": "דיסליפידמיה",
+    "start": "2016-12-28",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   },
+   {
+    "key": "budesonide",
+    "brand": "KINPEYGO CAP 4 mg",
+    "generic": "budesonide (targeted release)",
+    "dose": "16 mg",
+    "frequency": "1X1 ביום",
+    "indication": "IgA nephropathy",
+    "start": "2024-06-15",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   },
+   {
+    "key": "dapagliflozin",
+    "brand": "FORXIGA TAB 10 mg",
+    "generic": "dapagliflozin",
+    "dose": "10 mg",
+    "frequency": "1X1 ביום",
+    "indication": "CKD",
+    "start": "2018-01-14",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   },
+   {
+    "key": "latanoprost",
+    "brand": "XALATAN EYE DROPS",
+    "generic": "latanoprost",
+    "dose": "טיפה",
+    "frequency": "1X1 בערב",
+    "indication": "גלאוקומה",
+    "start": "2014-12-22",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   },
+   {
+    "key": "losartan",
+    "brand": "OCSAAR TAB 50 mg",
+    "generic": "losartan",
+    "dose": "50 mg",
+    "frequency": "1X1 ביום",
+    "indication": "יתר לחץ דם / אלבומינוריה",
+    "start": "2018-01-14",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   },
+   {
+    "key": "rosuvastatin",
+    "brand": "CRESTOR TAB 10 mg",
+    "generic": "rosuvastatin",
+    "dose": "10 mg",
+    "frequency": "1X1 בערב",
+    "indication": "דיסליפידמיה",
+    "start": "2015-07-27",
+    "stop": null,
+    "active_at_end": true,
+    "nsaid": false
+   }
+  ],
+  "medication_changes": [
+   {
+    "med": "losartan",
+    "action": "start",
+    "date": "2018-01-14",
+    "reason": "baseline"
+   },
+   {
+    "med": "budesonide",
+    "action": "start",
+    "date": "2024-06-15",
+    "reason": "baseline"
+   },
+   {
+    "med": "dapagliflozin",
+    "action": "start",
+    "date": "2018-01-14",
+    "reason": "baseline"
+   },
+   {
+    "med": "aspirin",
+    "action": "start",
+    "date": "2015-11-26",
+    "reason": "baseline"
+   },
+   {
+    "med": "rosuvastatin",
+    "action": "start",
+    "date": "2015-07-27",
+    "reason": "baseline"
+   },
+   {
+    "med": "atorvastatin",
+    "action": "start",
+    "date": "2016-12-28",
+    "reason": "baseline"
+   },
+   {
+    "med": "latanoprost",
+    "action": "start",
+    "date": "2014-12-22",
+    "reason": "baseline"
+   },
+   {
+    "med": "amlodipine",
+    "action": "start",
+    "date": "2017-02-18",
+    "reason": "baseline"
+   }
+  ],
+  "events": [
+   {
+    "type": "knee",
+    "date": "1998-12-07",
+    "title_he": "החלפת מפרק ברך",
+    "relevance": "unrelated",
+    "documented_in_emr": false
+   },
+   {
+    "type": "cholecystectomy",
+    "date": "2008-02-04",
+    "title_he": "כריתת כיס מרה",
+    "relevance": "unrelated",
+    "documented_in_emr": false
+   },
+   {
+    "type": "hip_fracture",
+    "date": "2017-12-13",
+    "title_he": "שבר צוואר ירך לאחר נפילה",
+    "relevance": "unrelated",
+    "documented_in_emr": true
+   },
+   {
+    "type": "hernia",
+    "date": "2022-08-10",
+    "title_he": "תיקון בקע מפשעתי",
+    "relevance": "unrelated",
+    "documented_in_emr": true
+   },
+   {
+    "type": "cataract",
+    "date": "2026-01-17",
+    "title_he": "ניתוח קטרקט",
+    "relevance": "unrelated",
+    "documented_in_emr": true
+   }
+  ],
+  "labs": [
+   {
+    "test": "creatinine",
+    "date": "2017-12-13",
+    "value": 1.22,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "surgery"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2017-12-13",
+    "value": 14.1,
+    "unit": "g/dL",
+    "vendor": "hospital",
+    "context": "surgery"
+   },
+   {
+    "test": "bicarbonate",
+    "date": "2024-06-05",
+    "value": 26,
+    "unit": "mmol/L",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "creatinine",
+    "date": "2024-06-05",
+    "value": 1.46,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "egfr",
+    "date": "2024-06-05",
+    "value": 53,
+    "unit": "mL/min/1.73m2",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "ferritin",
+    "date": "2024-06-05",
+    "value": 66,
+    "unit": "ng/mL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2024-06-05",
+    "value": 14.1,
+    "unit": "g/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "ldl",
+    "date": "2024-06-05",
+    "value": 46,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "potassium",
+    "date": "2024-06-05",
+    "value": 4.1,
+    "unit": "mmol/L",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "sodium",
+    "date": "2024-06-05",
+    "value": 143,
+    "unit": "mmol/L",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "uacr",
+    "date": "2024-06-05",
+    "value": 767,
+    "unit": "mg/g",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "urea",
+    "date": "2024-06-05",
+    "value": 67,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "uric_acid",
+    "date": "2024-06-05",
+    "value": 5.3,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "wbc",
+    "date": "2024-06-05",
+    "value": 6.7,
+    "unit": "K/µL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "bicarbonate",
+    "date": "2024-10-13",
+    "value": 25,
+    "unit": "mmol/L",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "creatinine",
+    "date": "2024-10-13",
+    "value": 1.49,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "egfr",
+    "date": "2024-10-13",
+    "value": 51,
+    "unit": "mL/min/1.73m2",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2024-10-13",
+    "value": 13.8,
+    "unit": "g/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "phosphorus",
+    "date": "2024-10-13",
+    "value": 3.4,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "platelets",
+    "date": "2024-10-13",
+    "value": 296,
+    "unit": "K/µL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "potassium",
+    "date": "2024-10-13",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "sodium",
+    "date": "2024-10-13",
+    "value": 142,
+    "unit": "mmol/L",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "tsat",
+    "date": "2024-10-13",
+    "value": 20,
+    "unit": "%",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "uacr",
+    "date": "2024-10-13",
+    "value": 1078,
+    "unit": "mg/g",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "urea",
+    "date": "2024-10-13",
+    "value": 58,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "uric_acid",
+    "date": "2024-10-13",
+    "value": 4.9,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "wbc",
+    "date": "2024-10-13",
+    "value": 8.8,
+    "unit": "K/µL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "creatinine",
+    "date": "2024-12-27",
+    "value": 1.46,
+    "unit": "mg/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "glucose",
+    "date": "2024-12-27",
+    "value": 87,
+    "unit": "mg/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2024-12-27",
+    "value": 14.1,
+    "unit": "g/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "potassium",
+    "date": "2024-12-27",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "albumin",
+    "date": "2025-04-03",
+    "value": 3.3,
+    "unit": "g/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "creatinine",
+    "date": "2025-04-03",
+    "value": 1.46,
+    "unit": "mg/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "egfr",
+    "date": "2025-04-03",
+    "value": 53,
+    "unit": "mL/min/1.73m2",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2025-04-03",
+    "value": 14.0,
+    "unit": "g/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "phosphorus",
+    "date": "2025-04-03",
+    "value": 3.6,
+    "unit": "mg/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "platelets",
+    "date": "2025-04-03",
+    "value": 313,
+    "unit": "K/µL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "potassium",
+    "date": "2025-04-03",
+    "value": 4.5,
+    "unit": "mmol/L",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "sodium",
+    "date": "2025-04-03",
+    "value": 142,
+    "unit": "mmol/L",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "uacr",
+    "date": "2025-04-03",
+    "value": 1065,
+    "unit": "mg/g",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "urea",
+    "date": "2025-04-03",
+    "value": 64,
+    "unit": "mg/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "albumin",
+    "date": "2025-07-22",
+    "value": 3.5,
+    "unit": "g/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "calcium",
+    "date": "2025-07-22",
+    "value": 9.5,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "creatinine",
+    "date": "2025-07-22",
+    "value": 1.46,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "egfr",
+    "date": "2025-07-22",
+    "value": 53,
+    "unit": "mL/min/1.73m2",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2025-07-22",
+    "value": 13.9,
+    "unit": "g/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "ldl",
+    "date": "2025-07-22",
+    "value": 45,
+    "unit": "mg/dL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "platelets",
+    "date": "2025-07-22",
+    "value": 217,
+    "unit": "K/µL",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "potassium",
+    "date": "2025-07-22",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "vendor": "hospital",
+    "context": "routine"
+   },
+   {
+    "test": "creatinine",
+    "date": "2025-09-14",
+    "value": 1.57,
+    "unit": "mg/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "glucose",
+    "date": "2025-09-14",
+    "value": 99,
+    "unit": "mg/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2025-09-14",
+    "value": 14.3,
+    "unit": "g/dL",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "potassium",
+    "date": "2025-09-14",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "vendor": "kupa",
+    "context": "routine"
+   },
+   {
+    "test": "bicarbonate",
+    "date": "2026-09-30",
+    "value": 27,
+    "unit": "mmol/L",
+    "vendor": "external",
+    "context": "routine"
+   },
+   {
+    "test": "calcium",
+    "date": "2026-09-30",
+    "value": 9.4,
+    "unit": "mg/dL",
+    "vendor": "external",
+    "context": "routine"
+   },
+   {
+    "test": "creatinine",
+    "date": "2026-09-30",
+    "value": 1.58,
+    "unit": "mg/dL",
+    "vendor": "external",
+    "context": "routine"
+   },
+   {
+    "test": "hemoglobin",
+    "date": "2026-09-30",
+    "value": 13.9,
+    "unit": "g/dL",
+    "vendor": "external",
+    "context": "routine"
+   },
+   {
+    "test": "potassium",
+    "date": "2026-09-30",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "vendor": "external",
+    "context": "routine"
+   },
+   {
+    "test": "pth",
+    "date": "2026-09-30",
+    "value": 84,
+    "unit": "pg/mL",
+    "vendor": "external",
+    "context": "routine"
+   },
+   {
+    "test": "urea",
+    "date": "2026-09-30",
+    "value": 67,
+    "unit": "mg/dL",
+    "vendor": "external",
+    "context": "routine"
+   },
+   {
+    "test": "wbc",
+    "date": "2026-09-30",
+    "value": 5.7,
+    "unit": "K/µL",
+    "vendor": "external",
+    "context": "routine"
+   }
+  ],
+  "nephrology_visits": [
+   "2024-06-15",
+   "2024-10-28",
+   "2025-04-14",
+   "2025-08-03",
+   "2026-10-08"
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+# environments and dependencies
+.venv/
+.venv*/
+**/.venv*/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local tooling, logs
+.claude/
+**/.claude/
+logs/
+*.log
+.DS_Store
+
+# model weights, caches, derived training data (regenerable, large)
+model/hf_cache/
+model/export/
+model/bench-extension/models/
+model/data/
+
+# generated run outputs
+eval/e2e_*/
+eval/panel_shots*/
+extension/dist/
+extension/dist-test/

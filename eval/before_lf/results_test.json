@@ -1,0 +1,178 @@
+{
+ "patients": 100,
+ "labs": {
+  "tp": 8163,
+  "fp": 0,
+  "fn": 471,
+  "p": 1,
+  "r": 0.9454482279360668,
+  "f1": 0.971959278442579,
+  "gt": 8634,
+  "pred": 8205,
+  "byPrecision": {
+   "day": {
+    "pred": 6965,
+    "precision": 1,
+    "recallShare": 0.8066944637479732
+   },
+   "month": {
+    "pred": 1094,
+    "precision": 1,
+    "recallShare": 0.12670836228862636
+   },
+   "window": {
+    "pred": 146,
+    "precision": 1,
+    "recallShare": 0.012045401899467222
+   }
+  }
+ },
+ "unknown": {
+  "items": 1340,
+  "real": 1339,
+  "missedMentions": 1370,
+  "surfaced": 1339,
+  "surfacedShareOfMissed": 0.9773722627737226,
+  "realShare": 0.9992537313432835
+ },
+ "excludedUndocumentable": {
+  "events": 2,
+  "starts": 0,
+  "stops": 12
+ },
+ "mentions": {
+  "lab_report": {
+   "n": 6058,
+   "found": 0.909045889732585,
+   "value": 0.909045889732585,
+   "date": 0.909045889732585,
+   "dateDayExact": 0.909045889732585
+  },
+  "nephrology_visit": {
+   "n": 6443,
+   "found": 0.8955455533136738,
+   "value": 0.8955455533136738,
+   "date": 0.8943038957007605,
+   "dateDayExact": 0.7310259196026696
+  },
+  "nephrology_visit (historical)": {
+   "n": 1722,
+   "found": 0.9285714285714286,
+   "value": 0.9285714285714286,
+   "date": 0.9210220673635308,
+   "dateDayExact": 0.8339140534262486
+  },
+  "discharge_letter": {
+   "n": 196,
+   "found": 0.8928571428571429,
+   "value": 0.8928571428571429,
+   "date": 0.8724489795918368,
+   "dateDayExact": 0.0663265306122449
+  },
+  "ed_note": {
+   "n": 8,
+   "found": 0.875,
+   "value": 0.875,
+   "date": 0.875,
+   "dateDayExact": 0.875
+  },
+  "family_doctor_note": {
+   "n": 56,
+   "found": 0.9821428571428571,
+   "value": 0.9821428571428571,
+   "date": 0.9821428571428571,
+   "dateDayExact": 0.9821428571428571
+  }
+ },
+ "historicalByDatePhrase": {
+  "day": {
+   "n": 716,
+   "found": 0.9245810055865922,
+   "value": 0.9245810055865922,
+   "date": 0.9245810055865922,
+   "dateDayExact": 0.9245810055865922,
+   "dateWithinMonth": 0.9245810055865922
+  },
+  "month": {
+   "n": 587,
+   "found": 0.919931856899489,
+   "value": 0.919931856899489,
+   "date": 0.9131175468483816,
+   "dateDayExact": 0.7359454855195912,
+   "dateWithinMonth": 0.919931856899489
+  },
+  "relative_prev": {
+   "n": 105,
+   "found": 0.9523809523809523,
+   "value": 0.9523809523809523,
+   "date": 0.9428571428571428,
+   "dateDayExact": 0.8666666666666667,
+   "dateWithinMonth": 0.8761904761904762
+  },
+  "month_no_year": {
+   "n": 107,
+   "found": 0.9252336448598131,
+   "value": 0.9252336448598131,
+   "date": 0.9158878504672897,
+   "dateDayExact": 0.7289719626168224,
+   "dateWithinMonth": 0.9252336448598131
+  },
+  "approx": {
+   "n": 103,
+   "found": 0.9611650485436893,
+   "value": 0.9611650485436893,
+   "date": 0.8932038834951457,
+   "dateDayExact": 0.7184466019417476,
+   "dateWithinMonth": 0.7184466019417476
+  },
+  "day_no_year": {
+   "n": 104,
+   "found": 0.9519230769230769,
+   "value": 0.9519230769230769,
+   "date": 0.9519230769230769,
+   "dateDayExact": 0.9519230769230769,
+   "dateWithinMonth": 0.9519230769230769
+  }
+ },
+ "meds": {
+  "tp": 835,
+  "fp": 2,
+  "fn": 0,
+  "p": 0.997610513739546,
+  "r": 1,
+  "f1": 0.9988038277511961
+ },
+ "medStart": {
+  "gt": 138,
+  "found": 138,
+  "recallWindow": 0.9130434782608695,
+  "recallPoint30d": 1,
+  "precisionPoint30d": 0.9261744966442953,
+  "medianWindowDays": 14
+ },
+ "medStop": {
+  "gt": 56,
+  "found": 56,
+  "recallWindow": 1,
+  "recallPoint30d": 0.8571428571428571,
+  "precisionPoint30d": 0.8428571428571429,
+  "medianWindowDays": 135
+ },
+ "events": {
+  "tp": 444,
+  "fp": 0,
+  "fn": 0,
+  "p": 1,
+  "r": 1,
+  "f1": 1,
+  "relevanceAcc": 1
+ },
+ "diagnoses": {
+  "gt": 560,
+  "tp": 560,
+  "recall": 1,
+  "relevanceAcc": 1
+ },
+ "ckdStageAcc": 1,
+ "seconds": 1.086
+}

@@ -1,0 +1,45 @@
+style        patients docs  labP    labR    wrongVal wrongDate UNK  medsP  medsR  medsF1 startWin stopWin  evR(ind) dxR(ind)
+original        30   561 1.000  0.999        0        0    0  1.000  1.000  1.000  0.951   1.000   1.000    1.000
+terse           30   552 0.995  0.995        4        7    5  1.000  1.000  1.000  0.780   0.750   0.993    1.000
+verbose         30   550 0.999  0.983        1        1   15  1.000  1.000  1.000  0.683   0.455   0.935    1.000
+codeswitch      30   558 0.998  0.990        3        4    9  1.000  1.000  1.000  0.756   0.667   1.000    1.000
+
+== original: top lab miss causes (of 5 missed mentions)
+     3  date not resolved: month
+     1  date not resolved: approx
+     1  no name span
+  -- medication
+
+== terse: top lab miss causes (of 16 missed mentions)
+    12  date not resolved: no date span
+     1  date not resolved: approx
+     1  date not resolved: month
+     1  no name span
+     1  name not in lexicon (surfaced as UNKNOWN): קאטינין down to
+  -- medication
+
+== verbose: top lab miss causes (of 67 missed mentions)
+     5  words between name and value: "עמדה על"
+     4  words between name and value: "של"
+     3  words between name and value: "עמד על"
+     3  words between name and value: "נמדדה ב-"
+     3  words between name and value: "עומד על"
+     2  words between name and value: "והתקבל ערך של"
+     2  words between name and value: "שהגיע ל-"
+     2  known name, not extracted (gap ":")
+     1  name not in lexicon (surfaced as UNKNOWN): creat עומד על
+     1  name not in lexicon (surfaced as UNKNOWN): נמדדה בריכוז של
+  -- medication
+
+== codeswitch: top lab miss causes (of 39 missed mentions)
+     8  date not resolved: no date span
+     5  words between name and value: "ירד ל-"
+     3  words between name and value: "עלה ל-"
+     3  words between name and value: "של"
+     2  name not in lexicon (surfaced as UNKNOWN): crp על
+     1  name not in lexicon (surfaced as UNKNOWN): נמצא creat של
+     1  words between name and value: "נמדד ב-"
+     1  words between name and value: "נמדד על"
+     1  date not resolved: approx
+     1  date not resolved: month
+  -- medication

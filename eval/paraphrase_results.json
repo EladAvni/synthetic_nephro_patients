@@ -1,0 +1,601 @@
+{
+ "original": {
+  "style": "original",
+  "patients": 30,
+  "documents": 561,
+  "seconds": 0.358,
+  "labs": {
+   "p": 1,
+   "r": 0.999291031549096,
+   "f1": 0.999645390070922,
+   "gt": 2821,
+   "pred": 2831,
+   "tp": 2819
+  },
+  "mention": {
+   "nephrology_visit": {
+    "n": 2127,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 0.8674188998589563
+   },
+   "nephrology_visit (historical)": {
+    "n": 530,
+    "found": 0.9981132075471698,
+    "value": 0.9981132075471698,
+    "date": 0.9905660377358491,
+    "dateDayExact": 0.8849056603773585
+   },
+   "lab_report": {
+    "n": 1996,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   },
+   "family_doctor_note": {
+    "n": 25,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   },
+   "discharge_letter": {
+    "n": 47,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 0.0425531914893617
+   },
+   "ed_note": {
+    "n": 2,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   }
+  },
+  "wrongValue": 0,
+  "wrongDate": 0,
+  "spurious": 0,
+  "wrongValueList": [],
+  "unknownItems": 0,
+  "meds": {
+   "p": 1,
+   "r": 1,
+   "f1": 1
+  },
+  "medStart": {
+   "gt": 41,
+   "found": 41,
+   "recallWindow": 0.9512195121951219,
+   "recallPoint30d": 1,
+   "precisionPoint30d": 0.8541666666666666,
+   "medianWindowDays": 0
+  },
+  "medStop": {
+   "gt": 14,
+   "found": 14,
+   "recallWindow": 1,
+   "recallPoint30d": 0.7857142857142857,
+   "precisionPoint30d": 0.7142857142857143,
+   "medianWindowDays": 97
+  },
+  "events": {
+   "r": 1,
+   "p": 1,
+   "relevanceAcc": 1
+  },
+  "diagnoses": {
+   "gt": 173,
+   "tp": 173,
+   "recall": 1,
+   "relevanceAcc": 1
+  },
+  "ckd": 1,
+  "labMentionMisses": 5,
+  "topLabMissCauses": [
+   {
+    "cause": "date not resolved: month",
+    "n": 3,
+    "example": "P004 P004-D018: …ובין בדם:12.3 (קודם 12.5 לפני כחצי שנה, 12.3 ב-ספטמבר 20"
+   },
+   {
+    "cause": "date not resolved: approx",
+    "n": 1,
+    "example": "P004 P004-D018: …אחרונה 07/03: המוגלובין בדם:12.3 (קודם 12.5 לפני כחצי ש"
+   },
+   {
+    "cause": "no name span",
+    "n": 1,
+    "example": "P009 P009-D009: …, 1.47 ב אפריל 2023), קצב סינון:37 (was 40 באפריל 2023"
+   }
+  ],
+  "topMedMissCauses": []
+ },
+ "terse": {
+  "style": "terse",
+  "patients": 30,
+  "documents": 552,
+  "seconds": 0.322,
+  "labs": {
+   "p": 0.9953900709219858,
+   "r": 0.9950372208436724,
+   "f1": 0.9952136146073391,
+   "gt": 2821,
+   "pred": 2830,
+   "tp": 2807
+  },
+  "mention": {
+   "nephrology_visit": {
+    "n": 2127,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 0.8674188998589563
+   },
+   "nephrology_visit (historical)": {
+    "n": 530,
+    "found": 0.9981132075471698,
+    "value": 0.9981132075471698,
+    "date": 0.9943396226415094,
+    "dateDayExact": 0.8811320754716981
+   },
+   "lab_report": {
+    "n": 1996,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   },
+   "family_doctor_note": {
+    "n": 21,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   },
+   "discharge_letter": {
+    "n": 47,
+    "found": 0.9787234042553191,
+    "value": 0.9787234042553191,
+    "date": 0.723404255319149,
+    "dateDayExact": 0.02127659574468085
+   },
+   "ed_note": {
+    "n": 2,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   }
+  },
+  "wrongValue": 4,
+  "wrongDate": 7,
+  "spurious": 2,
+  "wrongValueList": [
+   {
+    "pid": "P006",
+    "test": "creatinine",
+    "value": 5.88,
+    "date": "2026-07-31..2026-08-07",
+    "src": "5.88"
+   },
+   {
+    "pid": "P009",
+    "test": "creatinine",
+    "value": 2.91,
+    "date": "2025-12-20..2025-12-27",
+    "src": "2.91"
+   },
+   {
+    "pid": "P020",
+    "test": "creatinine",
+    "value": 3.46,
+    "date": "2026-03-28..2026-04-04",
+    "src": "3.46 מ\"ג/ד\"ל"
+   },
+   {
+    "pid": "P020",
+    "test": "wbc",
+    "value": 11.8,
+    "date": "2026-03-28..2026-04-04",
+    "src": "11.8"
+   }
+  ],
+  "unknownItems": 5,
+  "meds": {
+   "p": 1,
+   "r": 1,
+   "f1": 1
+  },
+  "medStart": {
+   "gt": 41,
+   "found": 34,
+   "recallWindow": 0.7804878048780488,
+   "recallPoint30d": 0.7317073170731707,
+   "precisionPoint30d": 0.75,
+   "medianWindowDays": 0
+  },
+  "medStop": {
+   "gt": 12,
+   "found": 9,
+   "recallWindow": 0.75,
+   "recallPoint30d": 0.5,
+   "precisionPoint30d": 0.6153846153846154,
+   "medianWindowDays": 0
+  },
+  "events": {
+   "r": 0.9927536231884058,
+   "p": 0.9927536231884058,
+   "relevanceAcc": 1
+  },
+  "diagnoses": {
+   "gt": 173,
+   "tp": 173,
+   "recall": 1,
+   "relevanceAcc": 1
+  },
+  "ckd": 1,
+  "labMentionMisses": 16,
+  "topLabMissCauses": [
+   {
+    "cause": "date not resolved: no date span",
+    "n": 12,
+    "example": "P006 P006-D008: …ימנים: התייבשות. מעבדה כניסה: קריאטינין 5.88, אשלגן 5.2"
+   },
+   {
+    "cause": "date not resolved: approx",
+    "n": 1,
+    "example": "P004 P004-D018: …אחרונה 07/03: המוגלובין בדם:12.3 (קודם 12.5 לפני כחצי ש"
+   },
+   {
+    "cause": "date not resolved: month",
+    "n": 1,
+    "example": "P004 P004-D018: …ובין בדם:12.3 (קודם 12.5 לפני כחצי שנה, 12.3 ב-ספטמבר 20"
+   },
+   {
+    "cause": "no name span",
+    "n": 1,
+    "example": "P009 P009-D009: …, 1.47 ב אפריל 2023), קצב סינון:37 (was 40 באפריל 2023"
+   },
+   {
+    "cause": "name not in lexicon (surfaced as UNKNOWN): קאטינין down to",
+    "n": 1,
+    "example": "P020 P020-D017: …y. Gradual improvement, קאטינין down to 3.09 at discharg"
+   }
+  ],
+  "topMedMissCauses": []
+ },
+ "verbose": {
+  "style": "verbose",
+  "patients": 30,
+  "documents": 550,
+  "seconds": 0.329,
+  "labs": {
+   "p": 0.9992795389048992,
+   "r": 0.9833392414037575,
+   "f1": 0.9912453099874933,
+   "gt": 2821,
+   "pred": 2780,
+   "tp": 2774
+  },
+  "mention": {
+   "nephrology_visit": {
+    "n": 2065,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 0.8687651331719128
+   },
+   "nephrology_visit (historical)": {
+    "n": 515,
+    "found": 0.9980582524271845,
+    "value": 0.9980582524271845,
+    "date": 0.9922330097087378,
+    "dateDayExact": 0.8660194174757282
+   },
+   "lab_report": {
+    "n": 1996,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   },
+   "family_doctor_note": {
+    "n": 21,
+    "found": 0.047619047619047616,
+    "value": 0.047619047619047616,
+    "date": 0.047619047619047616,
+    "dateDayExact": 0.047619047619047616
+   },
+   "discharge_letter": {
+    "n": 47,
+    "found": 0.14893617021276595,
+    "value": 0.14893617021276595,
+    "date": 0.1276595744680851,
+    "dateDayExact": 0
+   },
+   "ed_note": {
+    "n": 2,
+    "found": 0,
+    "value": 0,
+    "date": 0,
+    "dateDayExact": 0
+   }
+  },
+  "wrongValue": 1,
+  "wrongDate": 1,
+  "spurious": 0,
+  "wrongValueList": [
+   {
+    "pid": "P022",
+    "test": "creatinine",
+    "value": 1.83,
+    "date": "2022-05-30..2022-07-29",
+    "src": "1.83"
+   }
+  ],
+  "unknownItems": 15,
+  "meds": {
+   "p": 1,
+   "r": 1,
+   "f1": 1
+  },
+  "medStart": {
+   "gt": 41,
+   "found": 30,
+   "recallWindow": 0.6829268292682927,
+   "recallPoint30d": 0.6097560975609756,
+   "precisionPoint30d": 0.8333333333333334,
+   "medianWindowDays": 0
+  },
+  "medStop": {
+   "gt": 11,
+   "found": 5,
+   "recallWindow": 0.45454545454545453,
+   "recallPoint30d": 0.36363636363636365,
+   "precisionPoint30d": 0.9,
+   "medianWindowDays": 0
+  },
+  "events": {
+   "r": 0.935251798561151,
+   "p": 0.935251798561151,
+   "relevanceAcc": 1
+  },
+  "diagnoses": {
+   "gt": 173,
+   "tp": 173,
+   "recall": 1,
+   "relevanceAcc": 1
+  },
+  "ckd": 0.9666666666666667,
+  "labMentionMisses": 67,
+  "topLabMissCauses": [
+   {
+    "cause": "words between name and value: \"עמדה על\"",
+    "n": 5,
+    "example": "P002 P002-D014: …ית. בבדיקות מעבדה: רמת קראטינין עמדה על 1.74, וזוהי עליי"
+   },
+   {
+    "cause": "words between name and value: \"של\"",
+    "n": 4,
+    "example": "P007 P007-D025: …יה מובהקת. כמו כן נמדד רמת Uric acid של 6.3. לסיכום, או"
+   },
+   {
+    "cause": "words between name and value: \"עמד על\"",
+    "n": 3,
+    "example": "P004 P004-D001: …כו לאחר הניתוח נמצא כי המוגלובין עמד על 11.0, ואילו קריא"
+   },
+   {
+    "cause": "words between name and value: \"נמדדה ב-\"",
+    "n": 3,
+    "example": "P006 P006-D008: …עמדה על 5.88, ואילו רמת האשלגן נמדדה ב-5.2 mmol/L. כמו"
+   },
+   {
+    "cause": "words between name and value: \"עומד על\"",
+    "n": 3,
+    "example": "P011 P011-D006: …ניגוד. נמצא כי קריאטינין בסרום עומד על 1.73, המהווה עלי"
+   },
+   {
+    "cause": "words between name and value: \"והתקבל ערך של\"",
+    "n": 2,
+    "example": "P002 P002-D016: …יקות נמדד קריאטינין בסרום והתקבל ערך של 1.86, המצביע על"
+   },
+   {
+    "cause": "words between name and value: \"שהגיע ל-\"",
+    "n": 2,
+    "example": "P006 P006-D008: …גברים של wbc מספר 12.5, וכן CRP שהגיע ל-172.1 mg/L. בשל מ"
+   },
+   {
+    "cause": "known name, not extracted (gap \":\")",
+    "n": 2,
+    "example": "P029 P029-D008: …בדה שנלקחו לאחר ההתערבות הכירורגית: HGB:12.2, קראטינין:1"
+   },
+   {
+    "cause": "name not in lexicon (surfaced as UNKNOWN): creat עומד על",
+    "n": 1,
+    "example": "P001 P001-D011: …ומר ניגוד. נמצא כי ערך ה- CREAT עומד על 180 µmol/L, המה"
+   },
+   {
+    "cause": "name not in lexicon (surfaced as UNKNOWN): נמדדה בריכוז של",
+    "n": 1,
+    "example": "P002 P002-D014: …ל המטופל. רמת Uric Acid נמדדה בריכוז של 4.2 mg/dL. לסיכ"
+   }
+  ],
+  "topMedMissCauses": []
+ },
+ "codeswitch": {
+  "style": "codeswitch",
+  "patients": 30,
+  "documents": 558,
+  "seconds": 0.323,
+  "labs": {
+   "p": 0.9975,
+   "r": 0.9900744416873449,
+   "f1": 0.9937733499377335,
+   "gt": 2821,
+   "pred": 2809,
+   "tp": 2793
+  },
+  "mention": {
+   "nephrology_visit": {
+    "n": 2127,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 0.8674188998589563
+   },
+   "nephrology_visit (historical)": {
+    "n": 530,
+    "found": 0.9981132075471698,
+    "value": 0.9981132075471698,
+    "date": 0.9943396226415094,
+    "dateDayExact": 0.879245283018868
+   },
+   "lab_report": {
+    "n": 1996,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   },
+   "family_doctor_note": {
+    "n": 21,
+    "found": 0.6190476190476191,
+    "value": 0.6190476190476191,
+    "date": 0.6190476190476191,
+    "dateDayExact": 0.6190476190476191
+   },
+   "discharge_letter": {
+    "n": 47,
+    "found": 0.574468085106383,
+    "value": 0.574468085106383,
+    "date": 0.40425531914893614,
+    "dateDayExact": 0.02127659574468085
+   },
+   "ed_note": {
+    "n": 2,
+    "found": 1,
+    "value": 1,
+    "date": 1,
+    "dateDayExact": 1
+   }
+  },
+  "wrongValue": 3,
+  "wrongDate": 4,
+  "spurious": 0,
+  "wrongValueList": [
+   {
+    "pid": "P020",
+    "test": "creatinine",
+    "value": 3.46,
+    "date": "2026-03-28..2026-04-04",
+    "src": "3.46 מ\"ג/ד\"ל"
+   },
+   {
+    "pid": "P020",
+    "test": "wbc",
+    "value": 11.8,
+    "date": "2026-03-28..2026-04-04",
+    "src": "11.8"
+   },
+   {
+    "pid": "P027",
+    "test": "creatinine",
+    "value": 4.42,
+    "date": "2025-04-16..2025-04-23",
+    "src": "4.42"
+   }
+  ],
+  "unknownItems": 9,
+  "meds": {
+   "p": 1,
+   "r": 1,
+   "f1": 1
+  },
+  "medStart": {
+   "gt": 41,
+   "found": 33,
+   "recallWindow": 0.7560975609756098,
+   "recallPoint30d": 0.7073170731707317,
+   "precisionPoint30d": 0.7435897435897436,
+   "medianWindowDays": 0
+  },
+  "medStop": {
+   "gt": 12,
+   "found": 8,
+   "recallWindow": 0.6666666666666666,
+   "recallPoint30d": 0.5,
+   "precisionPoint30d": 0.8,
+   "medianWindowDays": 0
+  },
+  "events": {
+   "r": 1,
+   "p": 1,
+   "relevanceAcc": 1
+  },
+  "diagnoses": {
+   "gt": 173,
+   "tp": 173,
+   "recall": 1,
+   "relevanceAcc": 1
+  },
+  "ckd": 1,
+  "labMentionMisses": 39,
+  "topLabMissCauses": [
+   {
+    "cause": "date not resolved: no date span",
+    "n": 8,
+    "example": "P020 P020-D017: …luids. תוצאות מעבדה בעת קבלה: קריאטינין 3.46 מ\"ג/ד\"ל, אש"
+   },
+   {
+    "cause": "words between name and value: \"ירד ל-\"",
+    "n": 5,
+    "example": "P006 P006-D008: …האשפוז חל gradual improvement, Cr ירד ל-4.93 при dischar"
+   },
+   {
+    "cause": "words between name and value: \"עלה ל-\"",
+    "n": 3,
+    "example": "P002 P002-D014: …עם warmth מקומי. מעבדה: קראטינין עלה ל-1.74 (חריגה מהבס"
+   },
+   {
+    "cause": "words between name and value: \"של\"",
+    "n": 3,
+    "example": "P006 P006-D008: …on. On admission labs הראו קריאטינין של 5.88, אשלגן ב-5."
+   },
+   {
+    "cause": "name not in lexicon (surfaced as UNKNOWN): crp על",
+    "n": 2,
+    "example": "P006 P006-D008: …אשלגן ב-5.2 mmol/L, wbc של 12.5, CRP על 172.1 mg/L. קיבל/"
+   },
+   {
+    "cause": "name not in lexicon (surfaced as UNKNOWN): נמצא creat של",
+    "n": 1,
+    "example": "P001 P001-D011: …w-up לאחר CT עם contrast. נמצא CREAT של 180 µmol/L - el"
+   },
+   {
+    "cause": "words between name and value: \"נמדד ב-\"",
+    "n": 1,
+    "example": "P002 P002-D014: …יגה מהבסיס של המטופל), Uric Acid נמדד ב-4.2 mg/dL סיכום"
+   },
+   {
+    "cause": "words between name and value: \"נמדד על\"",
+    "n": 1,
+    "example": "P002 P002-D016: …CT עם contrast. קריאטינין בסרום נמדד על 1.86 - elevation"
+   },
+   {
+    "cause": "date not resolved: approx",
+    "n": 1,
+    "example": "P004 P004-D018: …אחרונה 07/03: המוגלובין בדם:12.3 (קודם 12.5 לפני כחצי ש"
+   },
+   {
+    "cause": "date not resolved: month",
+    "n": 1,
+    "example": "P004 P004-D018: …ובין בדם:12.3 (קודם 12.5 לפני כחצי שנה, 12.3 ב-ספטמבר 20"
+   }
+  ],
+  "topMedMissCauses": []
+ }
+}
