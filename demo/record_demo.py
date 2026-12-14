@@ -43,7 +43,9 @@ TITLE = """<!doctype html><html><body style="margin:0;height:100vh;display:flex;
 font-family:-apple-system,Segoe UI,Arial,sans-serif;color:#fff;text-align:center"><div>
 <div style="font-size:54px;font-weight:700;letter-spacing:.5px">{title}</div>
 <div style="font-size:26px;margin-top:18px;opacity:.95">{sub}</div>
-<div style="font-size:18px;margin-top:34px;opacity:.75">{foot}</div></div></body></html>"""
+<div style="display:inline-block;margin-top:30px;padding:10px 20px;border:2px solid #8fd19e;border-radius:999px;background:rgba(143,209,158,.14);font-size:21px;font-weight:600;color:#c9f2d2">{note}</div>
+<div style="font-size:18px;margin-top:26px;opacity:.75">{foot}</div></div></body></html>"""
+NOTE = "No real patient data anywhere: every rule was built and every model trained on synthetic patients only"
 
 
 async def main():
@@ -100,13 +102,13 @@ async def run_story(page, sw, base, info):
 
     # 0. title
     await page.set_content(TITLE.format(title="Librarian · ספרן", sub="One click turns a cluttered nephrology EMR chart into an organized, sourced summary",
-                                        foot="Chrome extension · Hebrew RTL · runs entirely in the browser · demo on SimEMR, synthetic patients only"))
-    await hold(4.5)
+                                        note=NOTE, foot="Chrome extension · Hebrew RTL · runs entirely in the browser · demo on SimEMR, a simulated EMR"))
+    await hold(5.5)
 
     # 1. the EMR as it is
     await e2e.open_patient(page, base, SKIN, info[FIRST], LEVEL)
     await hold(0.8)
-    await cap("A typical EMR chart: visits, lab reports, letters and scans spread over tabs, filters and pages.")
+    await cap("A simulated EMR with a synthetic patient: visits, lab reports, letters and scans spread over tabs, filters and pages.")
     await hold(2.5)
     await click(page.locator("a", has_text="מעבדה").first)
     await hold(2.2)
@@ -209,8 +211,8 @@ async def run_story(page, sw, base, info):
     await cap("")
     await page.set_content(TITLE.format(title="0 wrong values on every test set",
                                         sub="A value without a certain date is listed as “not shown”, never given a guessed one",
-                                        foot="Synthetic data only · a navigation aid, not a medical device"))
-    await hold(4.5)
+                                        note=NOTE, foot="All names and ID numbers shown are fictional · a navigation aid, not a medical device"))
+    await hold(5.5)
 
 
 if __name__ == "__main__":

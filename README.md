@@ -14,6 +14,10 @@ character-level ground truth.
 
 *([mp4 version](demo/out/librarian_demo.mp4), 100 s.) All patients, names and ID numbers shown are synthetic.*
 
+> **No real patient data was used anywhere in this project.** Every rule was developed, and every model trained and evaluated,
+> on synthetic patients generated here. The model experiments start from a public pretrained text model (multilingual e5);
+> all fine-tuning used synthetic data only.
+
 ---
 
 ## Results
